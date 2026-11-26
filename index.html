@@ -1,0 +1,1161 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calm Speech Studio — Large-Print Speech &amp; Reading Practice</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@600;700;800&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <div id="confetti-layer" class="confetti-layer" aria-hidden="true"></div>
+
+  <div class="app-shell">
+    <!-- Clean Top Bar -->
+    <header class="top-bar">
+      <div class="brand-area">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-name">Calm Speech Studio</span>
+      </div>
+
+      <nav class="tab-bar" role="tablist" aria-label="Practice modules">
+        <button id="tab-btn-dg" class="tab-btn" type="button" role="tab" aria-selected="false" aria-controls="panel-dg"
+          data-tab="dg">
+          <span class="tab-label">🦆 D / G</span>
+        </button>
+
+        <button id="tab-btn-sorter" class="tab-btn" type="button" role="tab" aria-selected="true"
+          aria-controls="panel-sorter" data-tab="sorter">
+          <span class="tab-label">🔤 Phonics</span>
+        </button>
+
+        <button id="tab-btn-fixer" class="tab-btn" type="button" role="tab" aria-selected="false"
+          aria-controls="panel-fixer" data-tab="fixer">
+          <span class="tab-label">🧩 Words</span>
+        </button>
+
+        <button id="tab-btn-zladder" class="tab-btn" type="button" role="tab" aria-selected="false"
+          aria-controls="panel-zladder" data-tab="zladder">
+          <span class="tab-label">🐝 /z/ &amp; /j/</span>
+        </button>
+
+        <button id="tab-btn-fluency" class="tab-btn" type="button" role="tab" aria-selected="false"
+          aria-controls="panel-fluency" data-tab="fluency">
+          <span class="tab-label">📖 Read</span>
+        </button>
+
+        <span id="lock-indicator" class="lock-pill" hidden title="Single-mode focus lock is active">🔒 Focus Lock</span>
+      </nav>
+
+      <div class="top-right-tools">
+        <div class="global-stars-pill" role="status" aria-live="polite" title="Total stars earned">
+          <span>⭐</span><strong id="global-star-count">0</strong><span id="global-sticker-tray"
+            class="sticker-tray"></span>
+        </div>
+
+        <button id="global-speed-btn" class="speed-pill-btn" type="button" title="Switch global speech speed">
+          🐢 <span id="global-speed-label">0.8x</span>
+        </button>
+
+        <button id="open-controls-btn" class="controls-btn" type="button" aria-haspopup="dialog"
+          aria-controls="teacher-drawer" title="Teacher & Helper Controls">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="4" y1="21" x2="4" y2="14"></line>
+            <line x1="4" y1="10" x2="4" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="12"></line>
+            <line x1="12" y1="8" x2="12" y2="3"></line>
+            <line x1="20" y1="21" x2="20" y2="16"></line>
+            <line x1="20" y1="12" x2="20" y2="3"></line>
+            <line x1="1" y1="14" x2="7" y2="14"></line>
+            <line x1="9" y1="8" x2="15" y2="8"></line>
+            <line x1="17" y1="16" x2="23" y2="16"></line>
+          </svg>
+          <span class="controls-label">Teacher</span>
+          <span id="missed-badge" class="missed-badge" hidden>0</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- =====================================================================
+         BONUS TAB: D & G MINIMAL PAIRS (PRESERVED + LARGE PRINT)
+         ===================================================================== -->
+    <main id="panel-dg" class="mode-panel" role="tabpanel" aria-labelledby="tab-btn-dg" hidden>
+      <div class="mode-header">
+        <div>
+          <h1 class="mode-title">D &amp; G Sound Buddies</h1>
+          <p class="mode-subtitle">Listen for <strong>/d/</strong> and <strong>/g/</strong>.</p>
+        </div>
+        <div class="dg-header-right">
+          <button id="dg-warmup-toggle-btn" class="subtle-pill-btn" type="button" hidden>← Warm-Up</button>
+          <div class="star-counter" role="status" aria-live="polite">
+            <span aria-hidden="true">⭐</span>
+            <span id="dg-star-count">0</span>
+            <span id="dg-sticker-tray" class="sticker-tray" aria-hidden="true"></span>
+          </div>
+        </div>
+      </div>
+
+      <section id="dg-warmup-view" class="dg-subview">
+        <p class="chunk-sentence">Tap a letter to hear its sound.</p>
+        <div class="letter-grid">
+          <button id="warmup-d-btn" class="letter-card card-d" type="button" data-letter="d">
+            <div class="card-mascot" id="warmup-d-mascot" aria-hidden="true"></div>
+            <div class="card-letters"><span class="big-letter">D</span><span class="small-letter">d</span></div>
+            <span class="phoneme-tag">/d/ "duh" — duck</span>
+          </button>
+          <button id="warmup-g-btn" class="letter-card card-g" type="button" data-letter="g">
+            <div class="card-mascot" id="warmup-g-mascot" aria-hidden="true"></div>
+            <div class="card-letters"><span class="big-letter">G</span><span class="small-letter">g</span></div>
+            <span class="phoneme-tag">/g/ "guh" — goat</span>
+          </button>
+        </div>
+
+        <div class="dg-mode-row">
+          <div class="mode-pills" role="radiogroup" aria-label="D and G sound position">
+            <button class="mode-pill" type="button" role="radio" aria-checked="true"
+              data-dg-mode="beginning">Beginning</button>
+            <button class="mode-pill" type="button" role="radio" aria-checked="false"
+              data-dg-mode="ending">Ending</button>
+            <button class="mode-pill" type="button" role="radio" aria-checked="false"
+              data-dg-mode="mixed">Mixed</button>
+          </div>
+          <button id="dg-start-btn" class="primary-cta-btn" type="button">Start Listening Game →</button>
+        </div>
+      </section>
+
+      <section id="dg-game-view" class="dg-subview" hidden>
+        <div class="round-meta">
+          <span id="dg-mode-badge" class="mode-badge">Beginning Sounds</span>
+          <span id="dg-position-cue" class="position-cue">Listen to the <strong>beginning</strong> sound</span>
+        </div>
+
+        <!-- 3-Second Pro Look Bar -->
+        <div id="dg-pro-look" class="pro-look-bar" hidden>
+          <span class="pro-look-text">👀 Pros read and listen carefully before clicking so they don't miss!</span>
+          <div class="pro-scan-track">
+            <div id="dg-pro-fill" class="pro-scan-fill"></div>
+          </div>
+        </div>
+
+        <div id="dg-listening-panel" class="focus-card dg-listening-card" aria-live="polite">
+          <h2 class="round-prompt">Which sound did you hear?</h2>
+          <div class="audio-speed-row">
+            <button id="dg-listen-btn" class="speed-btn speed-btn-primary" type="button">🔊 Listen Again</button>
+            <button id="dg-slow-btn" class="speed-btn slow-toggle-btn" type="button" aria-pressed="false">🐢 Extra Slow
+              (0.65x)</button>
+          </div>
+          <div id="dg-nudge-banner" class="inline-feedback is-nudge" role="status" aria-live="polite" hidden>
+            <span id="dg-nudge-text">Let's listen closely and try again!</span>
+          </div>
+        </div>
+
+        <div id="dg-reveal-panel" class="focus-card dg-reveal-card" role="status" aria-live="polite" hidden>
+          <span id="dg-reveal-praise" class="reveal-badge">Great listening!</span>
+          <div class="reveal-body">
+            <div id="dg-reveal-illustration" class="reveal-illustration" aria-hidden="true"></div>
+            <div class="reveal-word-block">
+              <div id="dg-reveal-word" class="reveal-word"></div>
+              <div class="audio-speed-row">
+                <button id="dg-reveal-replay-btn" class="speed-btn" type="button">🔊 Hear Word</button>
+                <button id="dg-next-btn" class="speed-btn speed-btn-primary" type="button">Next Word →</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="letter-grid" aria-label="Choose D or G">
+          <button id="dg-choice-d" class="letter-card card-d answer-card" type="button" data-choice="d">
+            <div class="answer-badge" id="game-d-mascot" aria-hidden="true"></div>
+            <div class="card-letters"><span class="big-letter">D</span><span class="small-letter">d</span></div>
+          </button>
+          <button id="dg-choice-g" class="letter-card card-g answer-card" type="button" data-choice="g">
+            <div class="answer-badge" id="game-g-mascot" aria-hidden="true"></div>
+            <div class="card-letters"><span class="big-letter">G</span><span class="small-letter">g</span></div>
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <!-- =====================================================================
+         TAB 1: PHONICS, BLENDING & LETTER CONTRAST
+         ===================================================================== -->
+    <main id="panel-sorter" class="mode-panel" role="tabpanel" aria-labelledby="tab-btn-sorter">
+      <div class="mode-header">
+        <div>
+          <h1 class="mode-title">Phonics, Blending &amp; Letter Contrast</h1>
+        </div>
+        <div class="quiet-counter" aria-live="polite">
+          Done: <strong id="sorter-count">0</strong>
+        </div>
+      </div>
+
+      <!-- Sub-drill Switcher -->
+      <div id="phonics-subdrill-bar" class="subdrill-bar" role="radiogroup" aria-label="Phonics drill">
+        <button class="subdrill-pill" type="button" role="radio" aria-checked="true" data-phonics-mode="ltf">l / t /
+          f</button>
+        <button class="subdrill-pill" type="button" role="radio" aria-checked="false" data-phonics-mode="thf">th vs.
+          f</button>
+        <button class="subdrill-pill" type="button" role="radio" aria-checked="false" data-phonics-mode="rl">r vs.
+          l</button>
+        <button class="subdrill-pill" type="button" role="radio" aria-checked="false" data-phonics-mode="pfbv">p/f &amp;
+          b/v</button>
+        <button class="subdrill-pill" type="button" role="radio" aria-checked="false" data-phonics-mode="vowels">Short
+          vs. Long</button>
+        <button class="subdrill-pill" type="button" role="radio" aria-checked="false" data-phonics-mode="endings">Crisp
+          Endings</button>
+        <button class="subdrill-pill" type="button" role="radio" aria-checked="false" data-phonics-mode="silent">Silent
+          Letters</button>
+        <button class="subdrill-pill" type="button" role="radio" aria-checked="false" data-phonics-mode="boxes">Sound
+          Boxes</button>
+        <button class="subdrill-pill" type="button" role="radio" aria-checked="false" data-phonics-mode="heart">Heart
+          Words</button>
+        <button class="subdrill-pill" type="button" role="radio" aria-checked="false" data-phonics-mode="glue">Glue
+          Blends</button>
+        <button class="subdrill-pill" type="button" role="radio" aria-checked="false" data-phonics-mode="magice">Magic-E
+          ✨</button>
+        <button class="subdrill-pill" type="button" role="radio" aria-checked="false" data-phonics-mode="ladder">Word
+          Ladders</button>
+        <button class="subdrill-pill" type="button" role="radio" aria-checked="false"
+          data-phonics-mode="bossyr">Bossy-R</button>
+        <button class="subdrill-pill" type="button" role="radio" aria-checked="false"
+          data-phonics-mode="rhyme">Rhymes</button>
+        <button class="subdrill-pill" type="button" role="radio" aria-checked="false"
+          data-phonics-mode="liso">L-Sound</button>
+        <button class="subdrill-pill" type="button" role="radio" aria-checked="false" data-phonics-mode="blend">Forward
+          Blending</button>
+      </div>
+
+      <!-- Single-sentence Chunked Step + Eye-Tracking Read It For Me -->
+      <div class="card-toolbar">
+        <div class="chunk-box">
+          <p id="phonics-chunk-text" class="chunk-sentence">Look at the letter shape and listen closely.</p>
+          <button id="phonics-chunk-next" class="chunk-next-btn" type="button">Next Tip →</button>
+        </div>
+        <button id="phonics-read-btn" class="eyetrack-btn" type="button" aria-pressed="false">
+          👁️ Read It For Me
+        </button>
+      </div>
+
+      <!-- 3-Second Pro Look Bar -->
+      <div id="phonics-pro-look" class="pro-look-bar" hidden>
+        <span class="pro-look-text">👀 Pros read carefully before clicking so they don't miss!</span>
+        <div class="pro-scan-track">
+          <div id="phonics-pro-fill" class="pro-scan-fill"></div>
+        </div>
+      </div>
+
+      <!-- SUB-VIEW A: LETTER CONTRAST / ISOLATION -->
+      <section id="phonics-contrast-view" class="focus-card sorter-stage">
+        <div id="phonics-mouth-cue" class="phonics-mouth-cue" hidden></div>
+        <div class="sorter-prompt-visual">
+          <div id="sorter-target-glyph" class="sorter-glyph" aria-hidden="true">l</div>
+          <div id="sorter-sound-only-badge" class="sound-only-badge" hidden>
+            <span aria-hidden="true">👂</span>
+            <span>Listen to the sound</span>
+          </div>
+        </div>
+
+        <div class="audio-speed-row">
+          <button id="sorter-play-slow" class="speed-btn" type="button">🐢 Extra Slow (0.65x)</button>
+          <button id="sorter-play-normal" class="speed-btn speed-btn-primary" type="button">🔊 Listen (0.8x)</button>
+          <button id="word-helper-btn" class="helper-bridge-btn" type="button" hidden>🌉 Word Helper</button>
+        </div>
+
+        <!-- Known-Word Anchor Bridge -->
+        <div id="word-helper-card" class="anchor-bridge-card" hidden>
+          <span class="anchor-label">Word Helper Bridge:</span>
+          <div id="word-helper-content" class="anchor-equation"></div>
+        </div>
+
+        <div id="sorter-feedback" class="inline-feedback" role="status" aria-live="polite" hidden>
+          <span id="sorter-feedback-text"></span>
+          <button id="sorter-next-btn" class="next-inline-btn" type="button" hidden>Next →</button>
+        </div>
+
+        <!-- Dynamic Choice Bins (l/t/f OR th/f OR L-sound isolation) -->
+        <div id="sorter-bins" class="sorter-bins" aria-label="Sound choices"></div>
+      </section>
+
+      <!-- SUB-VIEW B: FORWARD CHAINING BLENDER (Continuous Sound) -->
+      <section id="phonics-blend-view" class="focus-card blend-stage" hidden>
+        <div class="blend-header-row">
+          <span id="blend-progress" class="mode-badge">Word 1 of 6</span>
+          <button id="blend-helper-btn" class="helper-bridge-btn" type="button" hidden>🌉 Word Helper</button>
+        </div>
+
+        <!-- Known-Word Anchor Bridge for Blending -->
+        <div id="blend-helper-card" class="anchor-bridge-card" hidden>
+          <span class="anchor-label">Known Word Inside:</span>
+          <div id="blend-helper-content" class="anchor-equation"></div>
+        </div>
+
+        <!-- Revealed Letter Tiles + Continuous Connecting Wave Line -->
+        <div class="blend-display">
+          <div id="blend-tiles" class="blend-tiles" aria-live="polite"></div>
+          <svg id="blend-wave-svg" class="blend-wave-svg" viewBox="0 0 360 36" preserveAspectRatio="none"
+            aria-hidden="true">
+            <path id="blend-wave-path" d="M 10 18 Q 50 4, 90 18 T 170 18 T 250 18 T 330 18" fill="none" stroke="#0f766e"
+              stroke-width="5" stroke-linecap="round" />
+          </svg>
+          <p id="blend-step-caption" class="blend-caption">Stretch and connect each sound smoothly—no stopping!</p>
+        </div>
+
+        <div class="audio-speed-row">
+          <button id="blend-hear-btn" class="speed-btn" type="button">🔊 Stretch &amp; Hear</button>
+          <button id="blend-add-btn" class="speed-btn speed-btn-primary" type="button">Add Next Sound →</button>
+          <button id="blend-reset-btn" class="speed-btn" type="button">↺ Start Over</button>
+          <button id="blend-next-word-btn" class="speed-btn speed-btn-primary" type="button" hidden>Next Word →</button>
+        </div>
+        <!-- SUB-VIEW C: ELKONIN SOUND BOXES (ORTHOGRAPHIC MAPPING) -->
+        <section id="phonics-boxes-view" class="focus-card blend-stage" hidden>
+          <div class="blend-header-row">
+            <span id="boxes-progress" class="mode-badge">Word 1 of 8</span>
+            <span class="chunk-mini-hint">1 box = 1 sound (digraphs share a box!)</span>
+          </div>
+
+          <div id="elkonin-row" class="elkonin-row" aria-live="polite"></div>
+          <p id="boxes-caption" class="blend-caption">Listen first, then tap each box to map its sound!</p>
+
+          <div class="audio-speed-row">
+            <button id="boxes-hear-slow" class="speed-btn" type="button">🐢 Slow (0.65x)</button>
+            <button id="boxes-hear-btn" class="speed-btn speed-btn-primary" type="button">🔊 Hear Word (0.8x)</button>
+            <button id="boxes-reveal-btn" class="speed-btn" type="button">🔤 Map All Letters</button>
+            <button id="boxes-next-btn" class="speed-btn speed-btn-primary" type="button">Next Word →</button>
+          </div>
+        </section>
+
+        <!-- SUB-VIEW D: HEART WORDS (OPAQUE ENGLISH TRICKY PARTS) -->
+        <section id="phonics-heart-view" class="focus-card blend-stage" hidden>
+          <div class="blend-header-row">
+            <span id="heart-progress" class="mode-badge">Heart Word 1 of 8</span>
+            <span class="chunk-mini-hint">❤️ = Remember this tricky part by heart</span>
+          </div>
+
+          <div id="heart-display" class="heart-display" aria-live="polite"></div>
+          <p id="heart-tip" class="blend-caption"></p>
+
+          <div class="audio-speed-row">
+            <button id="heart-hear-slow" class="speed-btn" type="button">🐢 Slow (0.65x)</button>
+            <button id="heart-hear-btn" class="speed-btn speed-btn-primary" type="button">🔊 Hear Word (0.8x)</button>
+            <button id="heart-next-btn" class="speed-btn" type="button">Next Heart Word →</button>
+          </div>
+        </section>
+
+        <!-- SUB-VIEW E: NO-PAUSE GLUE BLENDS -->
+        <section id="phonics-glue-view" class="focus-card blend-stage" hidden>
+          <div class="blend-header-row">
+            <span id="glue-progress" class="mode-badge">Blend 1 of 8</span>
+            <span class="chunk-mini-hint">Glue the first two sounds—no "-eu" in between!</span>
+          </div>
+
+          <div id="glue-display" class="glue-display" aria-live="polite"></div>
+          <p id="glue-tip" class="blend-caption"></p>
+
+          <div class="audio-speed-row">
+            <button id="glue-hear-slow" class="speed-btn" type="button">🐢 Slow (0.65x)</button>
+            <button id="glue-hear-btn" class="speed-btn speed-btn-primary" type="button">🔊 Hear Blend (0.8x)</button>
+            <button id="glue-next-btn" class="speed-btn" type="button">Next Blend →</button>
+          </div>
+        </section>
+
+        <!-- SUB-VIEW F: MAGIC-E TRANSFORMER -->
+        <section id="phonics-magice-view" class="focus-card blend-stage" hidden>
+          <div class="blend-header-row">
+            <span id="magice-progress" class="mode-badge">Pair 1 of 6</span>
+            <span class="chunk-mini-hint">Silent "e" makes the vowel say its long name!</span>
+          </div>
+
+          <div id="magice-display" class="magice-display" aria-live="polite"></div>
+          <p id="magice-caption" class="blend-caption"></p>
+
+          <div class="audio-speed-row">
+            <button id="magice-toggle-btn" class="speed-btn speed-btn-primary" type="button">✨ Add Magic e</button>
+            <button id="magice-hear-btn" class="speed-btn" type="button">🔊 Hear Pair</button>
+            <button id="magice-next-btn" class="speed-btn" type="button">Next Pair →</button>
+          </div>
+        </section>
+
+        <!-- SUB-VIEW G: PHONEME SWITCHER / WORD LADDERS -->
+        <section id="phonics-ladder-view" class="focus-card blend-stage" hidden>
+          <div class="blend-header-row">
+            <span id="ladder-progress" class="mode-badge">Ladder 1 of 3</span>
+            <span class="chunk-mini-hint">Switch just ONE sound to climb the ladder!</span>
+          </div>
+
+          <div id="ladder-steps" class="ladder-steps" aria-live="polite"></div>
+          <p id="ladder-clue" class="blend-caption"></p>
+
+          <div class="audio-speed-row">
+            <button id="ladder-hear-btn" class="speed-btn" type="button">🔊 Hear Word</button>
+            <button id="ladder-climb-btn" class="speed-btn speed-btn-primary" type="button">Switch 1 Sound ↑</button>
+            <button id="ladder-next-btn" class="speed-btn" type="button">Next Ladder →</button>
+          </div>
+        </section>
+    </main>
+    ===================================================================== -->
+    <main id="panel-fixer" class="mode-panel" role="tabpanel" aria-labelledby="tab-btn-fixer" hidden>
+      <div class="mode-header">
+        <div>
+          <h1 class="mode-title">Word Fixer, Grammar &amp; Careful Listening</h1>
+        </div>
+        <div id="fixer-nav-pill" class="card-nav-pill">
+          <button id="fixer-prev-btn" class="mini-nav-btn" type="button" aria-label="Previous card">←</button>
+          <span id="fixer-progress" class="progress-text">Card 1 of 19</span>
+          <button id="fixer-next-nav-btn" class="mini-nav-btn" type="button" aria-label="Next card">→</button>
+        </div>
+      </div>
+
+      <!-- Sub-drill filter -->
+      <div id="fixer-subdrill-bar" class="subdrill-bar" role="radiogroup" aria-label="Word Fixer drill filter">
+        <button class="subdrill-pill" type="button" role="radio" aria-checked="true" data-fixer-filter="all">All
+          Cards</button>
+        <button class="subdrill-pill" type="button" role="radio" aria-checked="false"
+          data-fixer-filter="grammar">Grammar &amp; Words</button>
+        <button class="subdrill-pill" type="button" role="radio" aria-checked="false"
+          data-fixer-filter="natural">Natural English</button>
+        <button class="subdrill-pill" type="button" role="radio" aria-checked="false" data-fixer-filter="morph">Word
+          Parts</button>
+        <button class="subdrill-pill" type="button" role="radio" aria-checked="false"
+          data-fixer-filter="pronoun">Pronouns</button>
+        <button class="subdrill-pill" type="button" role="radio" aria-checked="false"
+          data-fixer-filter="connect">Connectors</button>
+        <button class="subdrill-pill" type="button" role="radio" aria-checked="false" data-fixer-filter="help">Ask for
+          Help</button>
+        <button class="subdrill-pill" type="button" role="radio" aria-checked="false"
+          data-fixer-filter="homophone">Look-Alikes</button>
+        <button class="subdrill-pill" type="button" role="radio" aria-checked="false" data-fixer-filter="infer">Clue
+          Detective</button>
+        <button class="subdrill-pill" type="button" role="radio" aria-checked="false"
+          data-fixer-filter="wh">WH-Questions</button>
+        <button class="subdrill-pill" type="button" role="radio" aria-checked="false" data-fixer-filter="shades">Word
+          Shades</button>
+        <button class="subdrill-pill" type="button" role="radio" aria-checked="false" data-fixer-filter="social">What
+          Would You Say?</button>
+        <button class="subdrill-pill" type="button" role="radio" aria-checked="false" data-fixer-filter="detail">Looked
+          vs. Is</button>
+      </div>
+
+      <!-- Single-sentence Chunked Step + Eye-Tracking -->
+      <div class="card-toolbar">
+        <div class="chunk-box">
+          <p id="fixer-chunk-text" class="chunk-sentence">Read the speech bubble slowly before picking.</p>
+          <button id="fixer-chunk-next" class="chunk-next-btn" type="button">Next Tip →</button>
+        </div>
+        <button id="fixer-read-btn" class="eyetrack-btn" type="button" aria-pressed="false">
+          👁️ Read It For Me
+        </button>
+      </div>
+
+      <!-- 3-Second Pro Look Bar -->
+      <div id="fixer-pro-look" class="pro-look-bar" hidden>
+        <span class="pro-look-text">👀 Pros read carefully before clicking so they don't miss!</span>
+        <div class="pro-scan-track">
+          <div id="fixer-pro-fill" class="pro-scan-fill"></div>
+        </div>
+      </div>
+
+      <section class="focus-card fixer-card">
+        <div class="scenario-top">
+          <div id="fixer-illustration" class="scenario-art" aria-hidden="true"></div>
+          <div class="speech-bubble-wrap">
+            <span id="fixer-context-tag" class="context-tag">Exact Word</span>
+            <div class="speech-bubble">
+              <p id="fixer-prompt-text" class="speech-quote"></p>
+            </div>
+            <div class="audio-speed-row" style="justify-content:flex-start;">
+              <button id="fixer-hear-prompt-btn" class="subtle-audio-btn" type="button">🔊 Hear (0.8x)</button>
+              <button id="fixer-hear-slow-btn" class="subtle-audio-btn" type="button">🐢 Extra Slow (0.65x)</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="fixer-choices-wrap">
+          <p id="fixer-choices-prompt" class="choices-prompt">Which answer fits best?</p>
+          <div id="fixer-choices" class="fixer-choices" role="group" aria-label="Answer choices"></div>
+        </div>
+
+        <div id="fixer-nudge" class="inline-feedback is-nudge" role="status" aria-live="polite" hidden>
+          <span>Good try! Listen to the key words and pick again.</span>
+        </div>
+
+        <!-- Match Reveal + 1-2-3 Repetition + Explain Why Reflection -->
+        <div id="fixer-reveal" class="fixer-reveal" role="status" aria-live="polite" hidden>
+          <p class="reveal-ack">Nice explaining! Here's the exact word:</p>
+          <div id="fixer-target-phrase" class="target-phrase-box"></div>
+
+          <div class="beat-bar" aria-label="Three times repetition counter">
+            <span class="beat-label">Listen 3 times:</span>
+            <div class="beat-dots">
+              <span id="beat-1" class="beat-dot" data-beat="1">1</span>
+              <span class="beat-dash" aria-hidden="true">–</span>
+              <span id="beat-2" class="beat-dot" data-beat="2">2</span>
+              <span class="beat-dash" aria-hidden="true">–</span>
+              <span id="beat-3" class="beat-dot" data-beat="3">3</span>
+            </div>
+          </div>
+
+          <!-- Low-Pressure "Explain Why" Reflection Card -->
+          <div class="explain-why-card">
+            <p class="explain-why-title">💬 Tell Teacher Ezra WHY you picked that!</p>
+            <div class="starter-chips" role="group" aria-label="Sentence starters">
+              <button class="starter-chip" type="button" data-starter="Because...">Because...</button>
+              <button class="starter-chip" type="button" data-starter="The word means...">The word means...</button>
+              <button class="starter-chip" type="button" data-starter="It sounds like...">It sounds like...</button>
+            </div>
+          </div>
+
+          <div class="reveal-controls">
+            <button id="fixer-replay3-btn" class="speed-btn" type="button">🔁 Replay 1–2–3</button>
+            <button id="fixer-next-card-btn" class="speed-btn speed-btn-primary" type="button">Next Card →</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- =====================================================================
+         TAB 3: /z/ vs. /j/ MOUTH-PART TRANSFER & ARTICULATION
+         ===================================================================== -->
+    <main id="panel-zladder" class="mode-panel" role="tabpanel" aria-labelledby="tab-btn-zladder" hidden>
+      <div class="mode-header">
+        <div>
+          <h1 class="mode-title">/z/ vs. /j/ Mouth-Part Transfer</h1>
+        </div>
+        <div class="quiet-counter" aria-live="polite">
+          Attempts: <strong id="z-attempt-count">0</strong>
+        </div>
+      </div>
+
+      <!-- 3-Stage Finger-Fade Ladder -->
+      <div class="stage-toggle-bar" role="radiogroup" aria-label="Finger prompt fading stage">
+        <button class="stage-pill" type="button" role="radio" aria-checked="true" data-z-stage="1">
+          <strong>Stage 1</strong>
+          <span>Finger Cue</span>
+        </button>
+        <button class="stage-pill" type="button" role="radio" aria-checked="false" data-z-stage="2">
+          <strong>Stage 2</strong>
+          <span>Fading Finger</span>
+        </button>
+        <button class="stage-pill" type="button" role="radio" aria-checked="false" data-z-stage="3">
+          <strong>Stage 3</strong>
+          <span>No Fingers</span>
+        </button>
+      </div>
+
+      <!-- Mouth-Part Transfer Switcher (/z/ vs /j/ vs Transfer) -->
+      <div class="subdrill-bar" role="radiogroup" aria-label="Mouth diagram view">
+        <button class="subdrill-pill" type="button" role="radio" aria-checked="true" data-mouth-view="z">/z/ Floating
+          Tongue</button>
+        <button class="subdrill-pill" type="button" role="radio" aria-checked="false" data-mouth-view="j">/j/ Roof
+          Tap</button>
+        <button class="subdrill-pill" type="button" role="radio" aria-checked="false" data-mouth-view="both">Compare /z/
+          vs. /j/</button>
+      </div>
+
+      <section class="focus-card z-ladder-card">
+        <!-- Side-Profile Mouth Transfer Visual + Stage Finger Cue -->
+        <div id="z-stage-visual" class="z-stage-visual"></div>
+
+        <!-- Optional Popsicle Stick Teacher Note -->
+        <div id="z-bite-note" class="bite-note-banner" hidden>
+          🪵 <strong>Teacher Note:</strong> Optional small bite object (e.g., popsicle stick on side teeth) to help hold
+          a steady small jaw space for /z/.
+        </div>
+
+        <!-- Chunked Single-Sentence Articulation Cue -->
+        <div class="chunk-box" style="width:100%;">
+          <p id="z-chunk-text" class="chunk-sentence">Keep a small space between your upper and lower jaw.</p>
+          <button id="z-chunk-next" class="chunk-next-btn" type="button">Next Step →</button>
+        </div>
+
+        <!-- Z vs J Contrast Pairs -->
+        <div id="zj-contrast-strip" class="zj-contrast-strip">
+          <span class="contrast-heading">Contrast Pairs (/z/ vs. /j/):</span>
+          <div class="zj-pair-row">
+            <button class="zj-pair-btn" type="button" data-zj-pair="zip-jump">zip ↔ jump</button>
+            <button class="zj-pair-btn" type="button" data-zj-pair="zoo-June">zoo ↔ June</button>
+            <button class="zj-pair-btn" type="button" data-zj-pair="buzz-budge">buzz ↔ budge</button>
+          </div>
+        </div>
+
+        <!-- Active Practice Target + 0.8x / 0.65x Audio -->
+        <div class="z-practice-box">
+          <div class="z-active-word-row">
+            <span id="z-active-label" class="z-active-label">/z/</span>
+            <span id="z-active-hint" class="z-active-hint">Calm forward buzz — tongue floats behind teeth</span>
+          </div>
+
+          <div class="audio-speed-row">
+            <button id="z-play-065" class="speed-btn" type="button">🐢 Extra Slow (0.65x)</button>
+            <button id="z-play-08" class="speed-btn speed-btn-primary" type="button">🔊 Listen (0.8x)</button>
+            <button id="z-log-attempt-btn" class="attempt-btn" type="button">+1 Quiet Try</button>
+          </div>
+        </div>
+
+        <!-- Sound & Practice Word Selector -->
+        <div class="z-word-strip" role="group" aria-label="/z/ and /j/ practice words">
+          <button class="z-word-chip active" type="button" data-z-item="z">/z/</button>
+          <button class="z-word-chip" type="button" data-z-item="zip">zip</button>
+          <button class="z-word-chip j-chip" type="button" data-z-item="jump">jump</button>
+          <button class="z-word-chip" type="button" data-z-item="zoo">zoo</button>
+          <button class="z-word-chip j-chip" type="button" data-z-item="June">June</button>
+          <button class="z-word-chip" type="button" data-z-item="buzz">buzz</button>
+          <button class="z-word-chip j-chip" type="button" data-z-item="budge">budge</button>
+          <button class="z-word-chip" type="button" data-z-item="zoom">zoom</button>
+          <button class="z-word-chip" type="button" data-z-item="fizz">fizz</button>
+          <button class="z-word-chip" type="button" data-z-item="zebra">zebra</button>
+          <button class="z-word-chip" type="button" data-z-item="puzzle">puzzle</button>
+          <button class="z-word-chip" type="button" data-z-item="cozy">cozy</button>
+          <button class="z-word-chip" type="button" data-z-item="cheese">cheese</button>
+        </div>
+      </section>
+    </main>
+
+    <!-- =====================================================================
+         TAB 4: FLUENCY, ECHO READING, SYLLABLES & MICRO-STORIES
+         ===================================================================== -->
+    <main id="panel-fluency" class="mode-panel" role="tabpanel" aria-labelledby="tab-btn-fluency" hidden>
+      <div class="mode-header">
+        <div>
+          <h1 class="mode-title">Reading Fluency &amp; Self-Monitoring</h1>
+        </div>
+        <div class="quiet-counter" aria-live="polite">
+          Read: <strong id="fluency-count">0</strong>
+        </div>
+      </div>
+
+      <!-- Fluency Sub-drill Switcher -->
+      <div class="subdrill-bar" role="radiogroup" aria-label="Fluency drill">
+        <button class="subdrill-pill" type="button" role="radio" aria-checked="true" data-fluency-mode="scoop">Phrase
+          Scooping</button>
+        <button class="subdrill-pill" type="button" role="radio" aria-checked="false" data-fluency-mode="linking">Word
+          Linking</button>
+        <button class="subdrill-pill" type="button" role="radio" aria-checked="false" data-fluency-mode="melody">Voice
+          Melody</button>
+        <button class="subdrill-pill" type="button" role="radio" aria-checked="false"
+          data-fluency-mode="punct">Punctuation (. ? !)</button>
+        <button class="subdrill-pill" type="button" role="radio" aria-checked="false"
+          data-fluency-mode="syllable">Syllable Splitter</button>
+        <button class="subdrill-pill" type="button" role="radio" aria-checked="false"
+          data-fluency-mode="story">Micro-Stories</button>
+        <button class="subdrill-pill" type="button" role="radio" aria-checked="false" data-fluency-mode="wordmap">Word
+          Maps</button>
+        <button class="subdrill-pill" type="button" role="radio" aria-checked="false"
+          data-fluency-mode="directions">2-Step Listening</button>
+        <button class="subdrill-pill" type="button" role="radio" aria-checked="false"
+          data-fluency-mode="dialogue">Mini-Dialogues</button>
+        <button class="subdrill-pill" type="button" role="radio" aria-checked="false"
+          data-fluency-mode="builder">Sentence Builder</button>
+      </div>
+
+      <!-- SUB-VIEW 4A: PHRASE SCOOPING + ECHO & COMPARE -->
+      <section id="fluency-scoop-view" class="focus-card fluency-stage">
+        <div class="blend-header-row">
+          <span id="scoop-progress" class="mode-badge">Sentence 1 of 5</span>
+          <span class="chunk-mini-hint">Read smoothly along each curved scoop!</span>
+        </div>
+
+        <div id="scoop-phrase-row" class="scoop-phrase-row" aria-live="polite"></div>
+
+        <div class="audio-speed-row">
+          <button id="scoop-hear-slow" class="speed-btn" type="button">🐢 Extra Slow (0.65x)</button>
+          <button id="scoop-hear-btn" class="speed-btn speed-btn-primary" type="button">🔊 Hear Model (0.8x)</button>
+          <button id="scoop-next-btn" class="speed-btn" type="button">Next Sentence →</button>
+        </div>
+
+        <!-- Local Echo & Compare Recorder (100% private in browser) -->
+        <div class="echo-box">
+          <span class="echo-label">🎙️ Echo &amp; Compare (Hear your own voice next to the model)</span>
+          <div class="audio-speed-row">
+            <button id="echo-record-btn" class="echo-btn" type="button">🎙️ Record My Voice</button>
+            <button id="echo-play-btn" class="speed-btn" type="button" disabled>▶ Play My Voice</button>
+            <button id="echo-compare-btn" class="speed-btn" type="button" disabled>🔁 Model → Me</button>
+          </div>
+          <p id="echo-status" class="echo-status" aria-live="polite">Tap Record, read the sentence smoothly, then tap
+            Stop.</p>
+        </div>
+      </section>
+
+      <!-- SUB-VIEW 4B: WORD LINKING (CONNECTED SPEECH) -->
+      <section id="fluency-linking-view" class="focus-card fluency-stage" hidden>
+        <div class="blend-header-row">
+          <span id="linking-progress" class="mode-badge">Link 1 of 6</span>
+          <span class="chunk-mini-hint">Connect the words smoothly across the bridge!</span>
+        </div>
+
+        <div id="linking-display" class="linking-display" aria-live="polite"></div>
+        <p id="linking-hint" class="blend-caption"></p>
+
+        <div class="audio-speed-row">
+          <button id="linking-hear-slow" class="speed-btn" type="button">🐢 Slow (0.65x)</button>
+          <button id="linking-hear-btn" class="speed-btn speed-btn-primary" type="button">🔊 Hear Smooth (0.8x)</button>
+          <button id="linking-next-btn" class="speed-btn" type="button">Next Phrase →</button>
+        </div>
+      </section>
+
+      <!-- SUB-VIEW 4C: VOICE MELODY (PITCH ARCS & FOCUS STRESS) -->
+      <section id="fluency-melody-view" class="focus-card fluency-stage" hidden>
+        <div class="blend-header-row">
+          <span id="melody-progress" class="mode-badge">Melody 1 of 6</span>
+          <span id="melody-type-badge" class="context-tag">Rising Pitch ↗</span>
+        </div>
+
+        <div id="melody-display" class="melody-display" aria-live="polite"></div>
+        <div id="melody-curve-box" class="melody-curve-box" aria-hidden="true"></div>
+        <p id="melody-hint" class="blend-caption"></p>
+
+        <div class="audio-speed-row">
+          <button id="melody-hear-slow" class="speed-btn" type="button">🐢 Slow (0.65x)</button>
+          <button id="melody-hear-btn" class="speed-btn speed-btn-primary" type="button">🔊 Hear Melody (0.8x)</button>
+          <button id="melody-next-btn" class="speed-btn" type="button">Next Melody →</button>
+        </div>
+      </section>
+
+      <!-- SUB-VIEW 4D: PUNCTUATION VOICES (. ? !) -->
+      <section id="fluency-punct-view" class="focus-card fluency-stage" hidden>
+        <div class="blend-header-row">
+          <span id="punct-progress" class="mode-badge">Sentence 1 of 4</span>
+          <span class="chunk-mini-hint">Tap . ? or ! to hear how punctuation changes your voice!</span>
+        </div>
+
+        <div id="punct-display" class="melody-display" aria-live="polite"></div>
+        <p id="punct-tip" class="blend-caption"></p>
+
+        <div class="audio-speed-row">
+          <button id="punct-period-btn" class="speed-btn" type="button" data-punct=".">. Calm Tell</button>
+          <button id="punct-question-btn" class="speed-btn" type="button" data-punct="?">? Ask Up</button>
+          <button id="punct-exclaim-btn" class="speed-btn" type="button" data-punct="!">! Excited</button>
+          <button id="punct-next-btn" class="speed-btn speed-btn-primary" type="button">Next Sentence →</button>
+        </div>
+      </section>
+
+      <!-- SUB-VIEW 4E: BIG-WORD SYLLABLE SPLITTER -->
+      <section id="fluency-syllable-view" class="focus-card fluency-stage" hidden>
+        <div class="blend-header-row">
+          <span id="syllable-progress" class="mode-badge">Word 1 of 8</span>
+          <span class="chunk-mini-hint">Bold dot (●) = louder, stressed beat</span>
+        </div>
+
+        <div id="syllable-display" class="syllable-display" aria-live="polite"></div>
+
+        <div class="audio-speed-row">
+          <button id="syllable-split-btn" class="speed-btn speed-btn-primary" type="button">✂️ Split Syllables</button>
+          <button id="syllable-hear-slow" class="speed-btn" type="button">🐢 Slow (0.65x)</button>
+          <button id="syllable-hear-btn" class="speed-btn" type="button">🔊 Hear Word (0.8x)</button>
+          <button id="syllable-next-btn" class="speed-btn" type="button">Next Word →</button>
+        </div>
+      </section>
+
+      <!-- SUB-VIEW 4C: 3-SENTENCE MICRO-STORIES WITH DETAIL CHECKS -->
+      <section id="fluency-story-view" class="focus-card fluency-stage" hidden>
+        <div class="blend-header-row">
+          <span id="story-progress" class="mode-badge">Story 1 of 4</span>
+          <button id="story-read-btn" class="eyetrack-btn" type="button" aria-pressed="false">👁️ Read It For
+            Me</button>
+        </div>
+
+        <h2 id="story-title" class="story-title"></h2>
+        <div id="story-body" class="story-body"></div>
+
+        <div id="story-pro-look" class="pro-look-bar" hidden>
+          <span class="pro-look-text">👀 Pros read carefully before clicking so they don't miss!</span>
+          <div class="pro-scan-track">
+            <div id="story-pro-fill" class="pro-scan-fill"></div>
+          </div>
+        </div>
+
+        <div class="story-q-box">
+          <p id="story-question" class="story-question"></p>
+          <div id="story-choices" class="fixer-choices" role="group" aria-label="Story question choices"></div>
+        </div>
+
+        <div id="story-nudge" class="inline-feedback is-nudge" hidden>
+          <span>Look back at the story sentences and try again!</span>
+        </div>
+
+        <div id="story-reveal" class="fixer-reveal" hidden>
+          <p id="story-feedback" class="reveal-ack"></p>
+
+          <!-- 3-Step Oral Narrative Retell Timeline -->
+          <div class="retell-box">
+            <p class="explain-why-title">🗣️ Retell the Story in 3 Steps!</p>
+            <div id="story-retell-steps" class="retell-grid"></div>
+            <div class="audio-speed-row">
+              <button id="retell-record-btn" class="echo-btn" type="button">🎙️ Record My Retell</button>
+              <button id="retell-play-btn" class="speed-btn" type="button" disabled>▶ Play My Retell</button>
+            </div>
+            <p id="retell-status" class="echo-status">Tap Record and tell the story: First, Next, Finally!</p>
+          </div>
+
+          <div class="explain-why-card">
+            <p class="explain-why-title">💬 Tell Teacher Ezra WHY you picked that!</p>
+            <div class="starter-chips">
+              <button class="starter-chip story-starter" type="button" data-starter="Because the story says...">Because
+                the story says...</button>
+              <button class="starter-chip story-starter" type="button" data-starter="I noticed that...">I noticed
+                that...</button>
+            </div>
+          </div>
+          <button id="story-next-btn" class="speed-btn speed-btn-primary" type="button">Next Story →</button>
+        </div>
+      </section>
+
+      <!-- SUB-VIEW 4G: INTERACTIVE SEMANTIC WORD MAPS -->
+      <section id="fluency-wordmap-view" class="focus-card fluency-stage" hidden>
+        <div class="blend-header-row">
+          <span id="wordmap-progress" class="mode-badge">Word Map 1 of 4</span>
+          <span class="chunk-mini-hint">Tap each bubble to describe the word!</span>
+        </div>
+
+        <div id="wordmap-center" class="wordmap-center"></div>
+        <div id="wordmap-grid" class="wordmap-grid" aria-live="polite"></div>
+
+        <div class="audio-speed-row">
+          <button id="wordmap-reveal-btn" class="speed-btn" type="button">✨ Reveal All</button>
+          <button id="wordmap-next-btn" class="speed-btn speed-btn-primary" type="button">Next Word Map →</button>
+        </div>
+      </section>
+
+      <!-- SUB-VIEW 4H: 2-STEP LISTENING & FOLLOWING DIRECTIONS -->
+      <section id="fluency-directions-view" class="focus-card fluency-stage" hidden>
+        <div class="blend-header-row">
+          <span id="dir-progress" class="mode-badge">Direction 1 of 5</span>
+          <span id="dir-step-badge" class="context-tag">Step 1 of 2</span>
+        </div>
+
+        <p id="dir-prompt-text" class="story-question" style="text-align:center;"></p>
+
+        <div class="audio-speed-row">
+          <button id="dir-hear-slow" class="speed-btn" type="button">🐢 Slow (0.65x)</button>
+          <button id="dir-hear-btn" class="speed-btn speed-btn-primary" type="button">🔊 Hear Direction (0.8x)</button>
+        </div>
+
+        <div id="dir-board" class="dir-board" role="group" aria-label="Tap icons in order"></div>
+
+        <div id="dir-feedback" class="inline-feedback" role="status" aria-live="polite" hidden>
+          <span id="dir-feedback-text"></span>
+          <button id="dir-next-btn" class="next-inline-btn" type="button" hidden>Next →</button>
+        </div>
+      </section>
+
+      <!-- SUB-VIEW 4I: 2-PERSON MINI-DIALOGUES (READER'S THEATER) -->
+      <section id="fluency-dialogue-view" class="focus-card fluency-stage" hidden>
+        <div class="blend-header-row">
+          <span id="dlg-progress" class="mode-badge">Dialogue 1 of 4</span>
+          <span class="chunk-mini-hint">Blue = Teacher Ezra • Green = Student</span>
+        </div>
+
+        <h2 id="dlg-title" class="story-title"></h2>
+        <div id="dlg-lines" class="dlg-lines" aria-live="polite"></div>
+
+        <div class="audio-speed-row">
+          <button id="dlg-hear-all-btn" class="speed-btn speed-btn-primary" type="button">🔊 Hear Full Dialogue</button>
+          <button id="dlg-next-btn" class="speed-btn" type="button">Next Dialogue →</button>
+        </div>
+      </section>
+
+      <!-- SUB-VIEW 4J: SENTENCE BUILDER (ENGLISH WORD ORDER) -->
+      <section id="fluency-builder-view" class="focus-card fluency-stage" hidden>
+        <div class="blend-header-row">
+          <span id="builder-progress" class="mode-badge">Sentence 1 of 5</span>
+          <span class="chunk-mini-hint">Tap the words in order to build the sentence!</span>
+        </div>
+
+        <div id="builder-emoji" class="builder-emoji" aria-hidden="true">🐸</div>
+        <div id="builder-tray" class="builder-tray" aria-live="polite"></div>
+        <div id="builder-bank" class="builder-bank" role="group" aria-label="Word tiles"></div>
+
+        <div id="builder-feedback" class="inline-feedback" role="status" aria-live="polite" hidden>
+          <span id="builder-feedback-text"></span>
+          <button id="builder-next-btn" class="next-inline-btn" type="button" hidden>Next →</button>
+        </div>
+
+        <div class="audio-speed-row">
+          <button id="builder-hear-btn" class="speed-btn" type="button">🔊 Hear Hint</button>
+          <button id="builder-reset-btn" class="speed-btn" type="button">↺ Clear</button>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- =====================================================================
+       TEACHER / HELPER CONTROLS DRAWER
+       ===================================================================== -->
+  <dialog id="teacher-drawer" class="drawer" aria-labelledby="drawer-title">
+    <div class="drawer-inner">
+      <div class="drawer-header">
+        <div>
+          <h2 id="drawer-title" class="drawer-title">Teacher &amp; Helper Controls</h2>
+          <p class="drawer-subtitle">Accommodations, sub-drills, voice model &amp; focus lock.</p>
+        </div>
+        <button id="close-controls-btn" class="icon-close-btn" type="button" aria-label="Close controls">✕</button>
+      </div>
+
+      <div class="drawer-content">
+        <!-- Global Attention & Pacing -->
+        <section class="drawer-section">
+          <h3 class="drawer-section-title">Global Attention &amp; Pacing</h3>
+          <label class="toggle-row">
+            <span><strong>3-Second Pro Look</strong> (scan before clicking)</span>
+            <input id="pro-look-toggle" type="checkbox" class="toggle-input" />
+          </label>
+          <label class="field-row">
+            <span>Global Speech Speed</span>
+            <select id="global-rate-select" class="drawer-select compact-select">
+              <option value="0.8">0.8x (Slow Default)</option>
+              <option value="0.65">0.65x (Extra Slow)</option>
+            </select>
+          </label>
+          <label class="field-row">
+            <span>1-on-1 Tab Lock</span>
+            <select id="mode-lock-select" class="drawer-select compact-select">
+              <option value="unlocked">All Tabs Unlocked</option>
+              <option value="sorter">Lock: Phonics &amp; Blend</option>
+              <option value="fixer">Lock: Word Fixer</option>
+              <option value="zladder">Lock: /z/ vs. /j/</option>
+              <option value="fluency">Lock: Fluency &amp; Read</option>
+              <option value="dg">Lock: D / G Pairs</option>
+            </select>
+          </label>
+          <label class="toggle-row">
+            <span>Lock to single active card (hide prev/next)</span>
+            <input id="single-card-lock-toggle" type="checkbox" class="toggle-input" />
+          </label>
+        </section>
+
+        <!-- Sub-Drill Toggles + Quick Focus Presets -->
+        <section class="drawer-section">
+          <h3 class="drawer-section-title">Today's Lesson Focus Preset</h3>
+          <div class="preset-row">
+            <button class="small-btn" type="button" data-focus-preset="all">All Drills</button>
+            <button class="small-btn" type="button" data-focus-preset="speaking">Speaking</button>
+            <button class="small-btn" type="button" data-focus-preset="listening">Listening</button>
+            <button class="small-btn" type="button" data-focus-preset="reading">Reading</button>
+          </div>
+          <h3 class="drawer-section-title" style="margin-top:6px;">Toggle Sub-Drills On / Off</h3>
+          <label class="toggle-row"><span>l / t / f Contrast</span><input id="drill-ltf-toggle" type="checkbox"
+              class="toggle-input" checked /></label>
+          <label class="toggle-row"><span>th vs. f Minimal Pairs</span><input id="drill-thf-toggle" type="checkbox"
+              class="toggle-input" checked /></label>
+          <label class="toggle-row"><span>r vs. l Minimal Pairs</span><input id="drill-rl-toggle" type="checkbox"
+              class="toggle-input" checked /></label>
+          <label class="toggle-row"><span>p/f &amp; b/v Contrasts</span><input id="drill-pfbv-toggle" type="checkbox"
+              class="toggle-input" checked /></label>
+          <label class="toggle-row"><span>Short vs. Long Vowels</span><input id="drill-vowels-toggle" type="checkbox"
+              class="toggle-input" checked /></label>
+          <label class="toggle-row"><span>Crisp Ending Consonants</span><input id="drill-endings-toggle" type="checkbox"
+              class="toggle-input" checked /></label>
+          <label class="toggle-row"><span>Silent Letters</span><input id="drill-silent-toggle" type="checkbox"
+              class="toggle-input" checked /></label>
+          <label class="toggle-row"><span>Elkonin Sound Boxes</span><input id="drill-boxes-toggle" type="checkbox"
+              class="toggle-input" checked /></label>
+          <label class="toggle-row"><span>Heart Words</span><input id="drill-heart-toggle" type="checkbox"
+              class="toggle-input" checked /></label>
+          <label class="toggle-row"><span>Glue Blends (pl/fr/st)</span><input id="drill-glue-toggle" type="checkbox"
+              class="toggle-input" checked /></label>
+          <label class="toggle-row"><span>Magic-E Transformer</span><input id="drill-magice-toggle" type="checkbox"
+              class="toggle-input" checked /></label>
+          <label class="toggle-row"><span>Word Ladders</span><input id="drill-ladder-toggle" type="checkbox"
+              class="toggle-input" checked /></label>
+          <label class="toggle-row"><span>Bossy-R (ar/or/er)</span><input id="drill-bossyr-toggle" type="checkbox"
+              class="toggle-input" checked /></label>
+          <label class="toggle-row"><span>Rhyme Families</span><input id="drill-rhyme-toggle" type="checkbox"
+              class="toggle-input" checked /></label>
+          <label class="toggle-row"><span>L-Sound Isolation</span><input id="drill-liso-toggle" type="checkbox"
+              class="toggle-input" checked /></label>
+          <label class="toggle-row"><span>Forward Chaining Blending</span><input id="drill-blend-toggle" type="checkbox"
+              class="toggle-input" checked /></label>
+          <label class="toggle-row"><span>Grammar &amp; Circumlocution</span><input id="drill-grammar-toggle"
+              type="checkbox" class="toggle-input" checked /></label>
+          <label class="toggle-row"><span>Natural English Swaps</span><input id="drill-natural-toggle" type="checkbox"
+              class="toggle-input" checked /></label>
+          <label class="toggle-row"><span>Word Parts (-ed/-s/un-/-er)</span><input id="drill-morph-toggle"
+              type="checkbox" class="toggle-input" checked /></label>
+          <label class="toggle-row"><span>Pronouns (he/she/they/it)</span><input id="drill-pronoun-toggle"
+              type="checkbox" class="toggle-input" checked /></label>
+          <label class="toggle-row"><span>Idea Connectors (because/but/so)</span><input id="drill-connect-toggle"
+              type="checkbox" class="toggle-input" checked /></label>
+          <label class="toggle-row"><span>Ask for Help Phrases</span><input id="drill-help-toggle" type="checkbox"
+              class="toggle-input" checked /></label>
+          <label class="toggle-row"><span>Look-Alike Homophones</span><input id="drill-homophone-toggle" type="checkbox"
+              class="toggle-input" checked /></label>
+          <label class="toggle-row"><span>Clue Detective (Inferencing)</span><input id="drill-infer-toggle"
+              type="checkbox" class="toggle-input" checked /></label>
+          <label class="toggle-row"><span>WH-Questions</span><input id="drill-wh-toggle" type="checkbox"
+              class="toggle-input" checked /></label>
+          <label class="toggle-row"><span>Word Shades (Opposites/Vivid)</span><input id="drill-shades-toggle"
+              type="checkbox" class="toggle-input" checked /></label>
+          <label class="toggle-row"><span>What Would You Say? (Social)</span><input id="drill-social-toggle"
+              type="checkbox" class="toggle-input" checked /></label>
+          <label class="toggle-row"><span>Auditory Highlighting (Looked vs. Is)</span><input id="drill-detail-toggle"
+              type="checkbox" class="toggle-input" checked /></label>
+          <label class="toggle-row"><span>Z vs. J Contrast Strip</span><input id="drill-zj-toggle" type="checkbox"
+              class="toggle-input" checked /></label>
+          <label class="toggle-row"><span>Show /z/ Bite-Stick Teacher Note</span><input id="z-bite-note-toggle"
+              type="checkbox" class="toggle-input" /></label>
+        </section>
+
+        <!-- Voice Text-to-Speech Model -->
+        <section class="drawer-section">
+          <h3 class="drawer-section-title">Voice Text-to-Speech Model</h3>
+          <label class="field-row">
+            <span>Voice Engine</span>
+            <select id="tts-engine-select" class="drawer-select compact-select">
+              <option value="studio">Studio HD Neural Voice (Ava, Free)</option>
+              <option value="openai">OpenAI gpt-4o-mini-tts (Neural)</option>
+              <option value="elevenlabs">ElevenLabs Flash v2.5 (Neural)</option>
+              <option value="browser">Browser Voice (Fallback)</option>
+            </select>
+          </label>
+
+          <div id="studio-voice-box" class="engine-subbox">
+            <div class="voice-controls">
+              <span class="engine-hint" style="flex:1;align-self:center;">Natural HD neural voice (Ava Multilingual) —
+                native 0.8x &amp; 0.65x clips, zero robot stretch.</span>
+              <button id="test-studio-btn" class="small-btn accent-btn" type="button">Test</button>
+            </div>
+          </div>
+
+          <div id="browser-voice-box" class="engine-subbox" hidden>
+            <div class="voice-controls">
+              <select id="voice-select" class="drawer-select"></select>
+              <button id="test-voice-btn" class="small-btn" type="button">Test</button>
+            </div>
+          </div>
+
+          <div id="openai-voice-box" class="engine-subbox" hidden>
+            <label class="field-row">
+              <span>Neural Voice</span>
+              <select id="openai-voice-select" class="drawer-select compact-select">
+                <option value="coral">Coral (Warm Teacher)</option>
+                <option value="nova">Nova</option>
+                <option value="shimmer">Shimmer</option>
+                <option value="sage">Sage</option>
+                <option value="alloy">Alloy</option>
+              </select>
+            </label>
+            <div class="api-key-row">
+              <input id="openai-api-key" type="password" class="drawer-input" placeholder="OpenAI API key (sk-...)"
+                autocomplete="off" />
+              <button id="test-openai-btn" class="small-btn accent-btn" type="button">Test</button>
+            </div>
+          </div>
+
+          <div id="eleven-voice-box" class="engine-subbox" hidden>
+            <label class="field-row">
+              <span>Neural Voice</span>
+              <select id="eleven-voice-select" class="drawer-select compact-select">
+                <option value="21m00Tcm4TlvDq8ikWAM">Rachel</option>
+                <option value="EXAVITQu4vr4xnSDxMaL">Sarah</option>
+                <option value="cgSgspJ2msm6clMCkdW9">Jessica</option>
+                <option value="FGY2WhTYpPnrIDTdsKH5">Laura</option>
+              </select>
+            </label>
+            <div class="api-key-row">
+              <input id="eleven-api-key" type="password" class="drawer-input" placeholder="ElevenLabs API key"
+                autocomplete="off" />
+              <button id="test-eleven-btn" class="small-btn accent-btn" type="button">Test</button>
+            </div>
+          </div>
+
+          <label class="toggle-row">
+            <span>Soft confirmation chimes</span>
+            <input id="sfx-toggle" type="checkbox" class="toggle-input" checked />
+          </label>
+          <p id="speech-note" class="speech-note" hidden></p>
+        </section>
+
+        <!-- Per-Tab Extra Controls -->
+        <section class="drawer-section">
+          <h3 class="drawer-section-title">Module Options</h3>
+          <label class="field-row">
+            <span>Phonics Prompt</span>
+            <select id="sorter-prompt-mode" class="drawer-select compact-select">
+              <option value="sound">Listening Only (Hide Answer)</option>
+              <option value="visual">Visual Shape Only (No Audio)</option>
+            </select>
+          </label>
+          <label class="field-row">
+            <span>Word Fixer Choices</span>
+            <select id="fixer-choice-count" class="drawer-select compact-select">
+              <option value="3">3 Choices</option>
+              <option value="2">2 Choices (Simpler)</option>
+            </select>
+          </label>
+          <label class="toggle-row">
+            <span>Auto-speak target 3× on match</span>
+            <input id="fixer-auto3-toggle" type="checkbox" class="toggle-input" checked />
+          </label>
+          <label class="field-row">
+            <span>/z/ Finger Stage</span>
+            <select id="drawer-z-stage" class="drawer-select compact-select">
+              <option value="1">Stage 1: Finger Cue</option>
+              <option value="2">Stage 2: Fading Finger</option>
+              <option value="3">Stage 3: No Fingers</option>
+            </select>
+          </label>
+          <label class="toggle-row">
+            <span>Count /z/ audio plays as attempts</span>
+            <input id="z-autocount-toggle" type="checkbox" class="toggle-input" checked />
+          </label>
+          <label class="field-row">
+            <span>D / G Pair Set</span>
+            <select id="drawer-dg-mode" class="drawer-select compact-select">
+              <option value="beginning">Beginning</option>
+              <option value="ending">Ending</option>
+              <option value="mixed">Mixed</option>
+            </select>
+          </label>
+          <label class="field-row">
+            <span>D / G Bank Size</span>
+            <select id="drawer-dg-bank" class="drawer-select compact-select">
+              <option value="expanded">Expanded (21 pairs)</option>
+              <option value="core">Core Only (11 pairs)</option>
+            </select>
+          </label>
+          <label class="toggle-row">
+            <span>Auto-play new D / G word</span>
+            <input id="drawer-dg-autoplay" type="checkbox" class="toggle-input" checked />
+          </label>
+          <div class="section-header-row">
+            <span class="sub-label">Missed D / G Pairs</span>
+            <button id="practice-missed-btn" class="small-btn accent-btn" type="button" disabled>Practice
+              Missed</button>
+          </div>
+          <div id="dg-missed-list" class="missed-list">
+            <p class="empty-note">No missed pairs yet.</p>
+          </div>
+        </section>
+
+        <!-- Session Stats, Universal Missed Items & Recap Copy -->
+        <section class="drawer-section session-footer">
+          <div class="stats-grid-4">
+            <div class="stat-box"><strong id="stat-dg">0</strong><span>D/G ⭐</span></div>
+            <div class="stat-box"><strong id="stat-sorted">0</strong><span>Phonics</span></div>
+            <div class="stat-box"><strong id="stat-fixed">0</strong><span>Words</span></div>
+            <div class="stat-box"><strong id="stat-z">0</strong><span>/z/ Tries</span></div>
+          </div>
+          <div id="all-missed-box" class="all-missed-box" hidden>
+            <span class="sub-label">Missed Items to Review:</span>
+            <div id="all-missed-list" class="missed-list"></div>
+          </div>
+          <button id="copy-recap-btn" class="small-btn accent-btn" type="button" style="width:100%;">📋 Copy Today's
+            Session Recap</button>
+          <p id="recap-status" class="engine-hint" hidden></p>
+          <button id="reset-all-btn" class="small-btn reset-btn" type="button">Reset Session Counters</button>
+        </section>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+
+</html>

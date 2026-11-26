@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+generate_audio.py
+.DS_Store
+*.log

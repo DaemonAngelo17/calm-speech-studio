@@ -1,0 +1,1786 @@
+{
+  "D! D says duh, like duck.": {
+    "norm": "audio_hd/d_d_says_duh_like_duck_d3550f_norm.mp3",
+    "slow": "audio_hd/d_d_says_duh_like_duck_d3550f_slow.mp3"
+  },
+  "G! G says guh, like goat.": {
+    "norm": "audio_hd/g_g_says_guh_like_goat_8a6158_norm.mp3",
+    "slow": "audio_hd/g_g_says_guh_like_goat_8a6158_slow.mp3"
+  },
+  "Date, gate. Remove. Zip, zoo, buzz.": {
+    "norm": "audio_hd/date_gate_remove_zip_zoo_buzz_86566c_norm.mp3",
+    "slow": "audio_hd/date_gate_remove_zip_zoo_buzz_86566c_slow.mp3"
+  },
+  "date": {
+    "norm": "audio_hd/date_5fc732_norm.mp3",
+    "slow": "audio_hd/date_5fc732_slow.mp3"
+  },
+  "gate": {
+    "norm": "audio_hd/gate_63d721_norm.mp3",
+    "slow": "audio_hd/gate_63d721_slow.mp3"
+  },
+  "down": {
+    "norm": "audio_hd/down_74e833_norm.mp3",
+    "slow": "audio_hd/down_74e833_slow.mp3"
+  },
+  "gown": {
+    "norm": "audio_hd/gown_c3390d_norm.mp3",
+    "slow": "audio_hd/gown_c3390d_slow.mp3"
+  },
+  "doe": {
+    "norm": "audio_hd/doe_2829fc_norm.mp3",
+    "slow": "audio_hd/doe_2829fc_slow.mp3"
+  },
+  "go": {
+    "norm": "audio_hd/go_34d1f9_norm.mp3",
+    "slow": "audio_hd/go_34d1f9_slow.mp3"
+  },
+  "dig": {
+    "norm": "audio_hd/dig_153447_norm.mp3",
+    "slow": "audio_hd/dig_153447_slow.mp3"
+  },
+  "gig": {
+    "norm": "audio_hd/gig_97d680_norm.mp3",
+    "slow": "audio_hd/gig_97d680_slow.mp3"
+  },
+  "dot": {
+    "norm": "audio_hd/dot_69eb76_norm.mp3",
+    "slow": "audio_hd/dot_69eb76_slow.mp3"
+  },
+  "got": {
+    "norm": "audio_hd/got_4a1a27_norm.mp3",
+    "slow": "audio_hd/got_4a1a27_slow.mp3"
+  },
+  "dust": {
+    "norm": "audio_hd/dust_63712a_norm.mp3",
+    "slow": "audio_hd/dust_63712a_slow.mp3"
+  },
+  "gust": {
+    "norm": "audio_hd/gust_a98c4b_norm.mp3",
+    "slow": "audio_hd/gust_a98c4b_slow.mp3"
+  },
+  "deer": {
+    "norm": "audio_hd/deer_cd6c41_norm.mp3",
+    "slow": "audio_hd/deer_cd6c41_slow.mp3"
+  },
+  "gear": {
+    "norm": "audio_hd/gear_fae005_norm.mp3",
+    "slow": "audio_hd/gear_fae005_slow.mp3"
+  },
+  "dill": {
+    "norm": "audio_hd/dill_94d6c2_norm.mp3",
+    "slow": "audio_hd/dill_94d6c2_slow.mp3"
+  },
+  "gill": {
+    "norm": "audio_hd/gill_0a80bb_norm.mp3",
+    "slow": "audio_hd/gill_0a80bb_slow.mp3"
+  },
+  "dull": {
+    "norm": "audio_hd/dull_97e545_norm.mp3",
+    "slow": "audio_hd/dull_97e545_slow.mp3"
+  },
+  "gull": {
+    "norm": "audio_hd/gull_b8c0e1_norm.mp3",
+    "slow": "audio_hd/gull_b8c0e1_slow.mp3"
+  },
+  "dame": {
+    "norm": "audio_hd/dame_5fc8b8_norm.mp3",
+    "slow": "audio_hd/dame_5fc8b8_slow.mp3"
+  },
+  "game": {
+    "norm": "audio_hd/game_c8d46d_norm.mp3",
+    "slow": "audio_hd/game_c8d46d_slow.mp3"
+  },
+  "daze": {
+    "norm": "audio_hd/daze_465a79_norm.mp3",
+    "slow": "audio_hd/daze_465a79_slow.mp3"
+  },
+  "gaze": {
+    "norm": "audio_hd/gaze_1e0029_norm.mp3",
+    "slow": "audio_hd/gaze_1e0029_slow.mp3"
+  },
+  "bud": {
+    "norm": "audio_hd/bud_48114f_norm.mp3",
+    "slow": "audio_hd/bud_48114f_slow.mp3"
+  },
+  "bug": {
+    "norm": "audio_hd/bug_ae0e4b_norm.mp3",
+    "slow": "audio_hd/bug_ae0e4b_slow.mp3"
+  },
+  "mud": {
+    "norm": "audio_hd/mud_c95e3d_norm.mp3",
+    "slow": "audio_hd/mud_c95e3d_slow.mp3"
+  },
+  "mug": {
+    "norm": "audio_hd/mug_4c0328_norm.mp3",
+    "slow": "audio_hd/mug_4c0328_slow.mp3"
+  },
+  "bed": {
+    "norm": "audio_hd/bed_001cbc_norm.mp3",
+    "slow": "audio_hd/bed_001cbc_slow.mp3"
+  },
+  "beg": {
+    "norm": "audio_hd/beg_63a08f_norm.mp3",
+    "slow": "audio_hd/beg_63a08f_slow.mp3"
+  },
+  "led": {
+    "norm": "audio_hd/led_0b98f7_norm.mp3",
+    "slow": "audio_hd/led_0b98f7_slow.mp3"
+  },
+  "leg": {
+    "norm": "audio_hd/leg_4e1df3_norm.mp3",
+    "slow": "audio_hd/leg_4e1df3_slow.mp3"
+  },
+  "rid": {
+    "norm": "audio_hd/rid_fc9004_norm.mp3",
+    "slow": "audio_hd/rid_fc9004_slow.mp3"
+  },
+  "rig": {
+    "norm": "audio_hd/rig_631cc1_norm.mp3",
+    "slow": "audio_hd/rig_631cc1_slow.mp3"
+  },
+  "bad": {
+    "norm": "audio_hd/bad_bae609_norm.mp3",
+    "slow": "audio_hd/bad_bae609_slow.mp3"
+  },
+  "bag": {
+    "norm": "audio_hd/bag_4a8271_norm.mp3",
+    "slow": "audio_hd/bag_4a8271_slow.mp3"
+  },
+  "bid": {
+    "norm": "audio_hd/bid_12879f_norm.mp3",
+    "slow": "audio_hd/bid_12879f_slow.mp3"
+  },
+  "big": {
+    "norm": "audio_hd/big_d86187_norm.mp3",
+    "slow": "audio_hd/big_d86187_slow.mp3"
+  },
+  "did": {
+    "norm": "audio_hd/did_ee85b6_norm.mp3",
+    "slow": "audio_hd/did_ee85b6_slow.mp3"
+  },
+  "sad": {
+    "norm": "audio_hd/sad_49f0ba_norm.mp3",
+    "slow": "audio_hd/sad_49f0ba_slow.mp3"
+  },
+  "sag": {
+    "norm": "audio_hd/sag_0ed4ad_norm.mp3",
+    "slow": "audio_hd/sag_0ed4ad_slow.mp3"
+  },
+  "dud": {
+    "norm": "audio_hd/dud_807dfc_norm.mp3",
+    "slow": "audio_hd/dud_807dfc_slow.mp3"
+  },
+  "dug": {
+    "norm": "audio_hd/dug_fb47e0_norm.mp3",
+    "slow": "audio_hd/dug_fb47e0_slow.mp3"
+  },
+  "l... leaf": {
+    "norm": "audio_hd/l_leaf_8e7ddf_norm.mp3",
+    "slow": "audio_hd/l_leaf_8e7ddf_slow.mp3"
+  },
+  "l... lamp": {
+    "norm": "audio_hd/l_lamp_38ef10_norm.mp3",
+    "slow": "audio_hd/l_lamp_38ef10_slow.mp3"
+  },
+  "l... lion": {
+    "norm": "audio_hd/l_lion_f41b74_norm.mp3",
+    "slow": "audio_hd/l_lion_f41b74_slow.mp3"
+  },
+  "l... lake": {
+    "norm": "audio_hd/l_lake_830acd_norm.mp3",
+    "slow": "audio_hd/l_lake_830acd_slow.mp3"
+  },
+  "l... lemon": {
+    "norm": "audio_hd/l_lemon_bd05f0_norm.mp3",
+    "slow": "audio_hd/l_lemon_bd05f0_slow.mp3"
+  },
+  "l... ladder": {
+    "norm": "audio_hd/l_ladder_180aa5_norm.mp3",
+    "slow": "audio_hd/l_ladder_180aa5_slow.mp3"
+  },
+  "l... ladybug": {
+    "norm": "audio_hd/l_ladybug_b5a870_norm.mp3",
+    "slow": "audio_hd/l_ladybug_b5a870_slow.mp3"
+  },
+  "l... log": {
+    "norm": "audio_hd/l_log_4ffe37_norm.mp3",
+    "slow": "audio_hd/l_log_4ffe37_slow.mp3"
+  },
+  "t... top": {
+    "norm": "audio_hd/t_top_74c284_norm.mp3",
+    "slow": "audio_hd/t_top_74c284_slow.mp3"
+  },
+  "t... tent": {
+    "norm": "audio_hd/t_tent_3aef60_norm.mp3",
+    "slow": "audio_hd/t_tent_3aef60_slow.mp3"
+  },
+  "t... turtle": {
+    "norm": "audio_hd/t_turtle_230831_norm.mp3",
+    "slow": "audio_hd/t_turtle_230831_slow.mp3"
+  },
+  "t... tap": {
+    "norm": "audio_hd/t_tap_d90721_norm.mp3",
+    "slow": "audio_hd/t_tap_d90721_slow.mp3"
+  },
+  "t... tiger": {
+    "norm": "audio_hd/t_tiger_bd9ce7_norm.mp3",
+    "slow": "audio_hd/t_tiger_bd9ce7_slow.mp3"
+  },
+  "t... train": {
+    "norm": "audio_hd/t_train_7f5b6f_norm.mp3",
+    "slow": "audio_hd/t_train_7f5b6f_slow.mp3"
+  },
+  "t... table": {
+    "norm": "audio_hd/t_table_f8d78b_norm.mp3",
+    "slow": "audio_hd/t_table_f8d78b_slow.mp3"
+  },
+  "t... toast": {
+    "norm": "audio_hd/t_toast_19c5ce_norm.mp3",
+    "slow": "audio_hd/t_toast_19c5ce_slow.mp3"
+  },
+  "f... fish": {
+    "norm": "audio_hd/f_fish_0e2ec9_norm.mp3",
+    "slow": "audio_hd/f_fish_0e2ec9_slow.mp3"
+  },
+  "f... fan": {
+    "norm": "audio_hd/f_fan_b920f1_norm.mp3",
+    "slow": "audio_hd/f_fan_b920f1_slow.mp3"
+  },
+  "f... frog": {
+    "norm": "audio_hd/f_frog_a0d85e_norm.mp3",
+    "slow": "audio_hd/f_frog_a0d85e_slow.mp3"
+  },
+  "f... feather": {
+    "norm": "audio_hd/f_feather_9f245c_norm.mp3",
+    "slow": "audio_hd/f_feather_9f245c_slow.mp3"
+  },
+  "f... fox": {
+    "norm": "audio_hd/f_fox_53311a_norm.mp3",
+    "slow": "audio_hd/f_fox_53311a_slow.mp3"
+  },
+  "f... fork": {
+    "norm": "audio_hd/f_fork_8b0818_norm.mp3",
+    "slow": "audio_hd/f_fork_8b0818_slow.mp3"
+  },
+  "f... flower": {
+    "norm": "audio_hd/f_flower_544c65_norm.mp3",
+    "slow": "audio_hd/f_flower_544c65_slow.mp3"
+  },
+  "f... firefly": {
+    "norm": "audio_hd/f_firefly_3fc082_norm.mp3",
+    "slow": "audio_hd/f_firefly_3fc082_slow.mp3"
+  },
+  "Get out the ads!": {
+    "norm": "audio_hd/get_out_the_ads_b98d1e_norm.mp3",
+    "slow": "audio_hd/get_out_the_ads_b98d1e_slow.mp3"
+  },
+  "Zombies should end up at night": {
+    "norm": "audio_hd/zombies_should_end_up_at_night_143df0_norm.mp3",
+    "slow": "audio_hd/zombies_should_end_up_at_night_143df0_slow.mp3"
+  },
+  "Can be brokable": {
+    "norm": "audio_hd/can_be_brokable_e38fb1_norm.mp3",
+    "slow": "audio_hd/can_be_brokable_e38fb1_slow.mp3"
+  },
+  "Saying I hate it while smiling at a tricky story": {
+    "norm": "audio_hd/saying_i_hate_it_while_smiling_at__8111af_norm.mp3",
+    "slow": "audio_hd/saying_i_hate_it_while_smiling_at__8111af_slow.mp3"
+  },
+  "Saying I don't get angry, I get sad after breaking a toy": {
+    "norm": "audio_hd/saying_i_don_t_get_angry_i_get_sad_699ec0_norm.mp3",
+    "slow": "audio_hd/saying_i_don_t_get_angry_i_get_sad_699ec0_slow.mp3"
+  },
+  "The thing that makes bread hot and crunchy": {
+    "norm": "audio_hd/the_thing_that_makes_bread_hot_and_c2f728_norm.mp3",
+    "slow": "audio_hd/the_thing_that_makes_bread_hot_and_c2f728_slow.mp3"
+  },
+  "Make the sound go up more louder!": {
+    "norm": "audio_hd/make_the_sound_go_up_more_louder_d93971_norm.mp3",
+    "slow": "audio_hd/make_the_sound_go_up_more_louder_d93971_slow.mp3"
+  },
+  "The paper got pulled into two pieces": {
+    "norm": "audio_hd/the_paper_got_pulled_into_two_piec_0a2886_norm.mp3",
+    "slow": "audio_hd/the_paper_got_pulled_into_two_piec_0a2886_slow.mp3"
+  },
+  "I un-remembered where my backpack is": {
+    "norm": "audio_hd/i_un_remembered_where_my_backpack__117d47_norm.mp3",
+    "slow": "audio_hd/i_un_remembered_where_my_backpack__117d47_slow.mp3"
+  },
+  "Saying I'm fine while stomping feet after losing a game": {
+    "norm": "audio_hd/saying_i_m_fine_while_stomping_fee_f0af6e_norm.mp3",
+    "slow": "audio_hd/saying_i_m_fine_while_stomping_fee_f0af6e_slow.mp3"
+  },
+  "Saying This is boring while staring at a hard puzzle": {
+    "norm": "audio_hd/saying_this_is_boring_while_starin_0bf746_norm.mp3",
+    "slow": "audio_hd/saying_this_is_boring_while_starin_0bf746_slow.mp3"
+  },
+  "Saying Go away while covering ears during a loud noise": {
+    "norm": "audio_hd/saying_go_away_while_covering_ears_736285_norm.mp3",
+    "slow": "audio_hd/saying_go_away_while_covering_ears_736285_slow.mp3"
+  },
+  "Remove": {
+    "norm": "audio_hd/remove_1063e3_norm.mp3",
+    "slow": "audio_hd/remove_1063e3_slow.mp3"
+  },
+  "Zombies come out at night": {
+    "norm": "audio_hd/zombies_come_out_at_night_14875e_norm.mp3",
+    "slow": "audio_hd/zombies_come_out_at_night_14875e_slow.mp3"
+  },
+  "Breakable": {
+    "norm": "audio_hd/breakable_61495d_norm.mp3",
+    "slow": "audio_hd/breakable_61495d_slow.mp3"
+  },
+  "It feels tricky right now": {
+    "norm": "audio_hd/it_feels_tricky_right_now_443d81_norm.mp3",
+    "slow": "audio_hd/it_feels_tricky_right_now_443d81_slow.mp3"
+  },
+  "Frustrated or mad about the broken toy": {
+    "norm": "audio_hd/frustrated_or_mad_about_the_broken_aa3971_norm.mp3",
+    "slow": "audio_hd/frustrated_or_mad_about_the_broken_aa3971_slow.mp3"
+  },
+  "Toaster": {
+    "norm": "audio_hd/toaster_372172_norm.mp3",
+    "slow": "audio_hd/toaster_372172_slow.mp3"
+  },
+  "Turn up the volume": {
+    "norm": "audio_hd/turn_up_the_volume_95f9e9_norm.mp3",
+    "slow": "audio_hd/turn_up_the_volume_95f9e9_slow.mp3"
+  },
+  "Tore": {
+    "norm": "audio_hd/tore_64ecd6_norm.mp3",
+    "slow": "audio_hd/tore_64ecd6_slow.mp3"
+  },
+  "Forgot": {
+    "norm": "audio_hd/forgot_391dd9_norm.mp3",
+    "slow": "audio_hd/forgot_391dd9_slow.mp3"
+  },
+  "Disappointed about losing": {
+    "norm": "audio_hd/disappointed_about_losing_4aee9a_norm.mp3",
+    "slow": "audio_hd/disappointed_about_losing_4aee9a_slow.mp3"
+  },
+  "Stuck and needing a hint": {
+    "norm": "audio_hd/stuck_and_needing_a_hint_bdf8f3_norm.mp3",
+    "slow": "audio_hd/stuck_and_needing_a_hint_bdf8f3_slow.mp3"
+  },
+  "Overwhelmed by the loud noise": {
+    "norm": "audio_hd/overwhelmed_by_the_loud_noise_f5b604_norm.mp3",
+    "slow": "audio_hd/overwhelmed_by_the_loud_noise_f5b604_slow.mp3"
+  },
+  "zip": {
+    "norm": "audio_hd/zip_adcdbd_norm.mp3",
+    "slow": "audio_hd/zip_adcdbd_slow.mp3"
+  },
+  "zoo": {
+    "norm": "audio_hd/zoo_d2cbe6_norm.mp3",
+    "slow": "audio_hd/zoo_d2cbe6_slow.mp3"
+  },
+  "buzz": {
+    "norm": "audio_hd/buzz_b9056d_norm.mp3",
+    "slow": "audio_hd/buzz_b9056d_slow.mp3"
+  },
+  "zoom": {
+    "norm": "audio_hd/zoom_15913c_norm.mp3",
+    "slow": "audio_hd/zoom_15913c_slow.mp3"
+  },
+  "fizz": {
+    "norm": "audio_hd/fizz_b6bfa6_norm.mp3",
+    "slow": "audio_hd/fizz_b6bfa6_slow.mp3"
+  },
+  "zebra": {
+    "norm": "audio_hd/zebra_69c459_norm.mp3",
+    "slow": "audio_hd/zebra_69c459_slow.mp3"
+  },
+  "zero": {
+    "norm": "audio_hd/zero_d02c4c_norm.mp3",
+    "slow": "audio_hd/zero_d02c4c_slow.mp3"
+  },
+  "zigzag": {
+    "norm": "audio_hd/zigzag_d45e97_norm.mp3",
+    "slow": "audio_hd/zigzag_d45e97_slow.mp3"
+  },
+  "puzzle": {
+    "norm": "audio_hd/puzzle_2d8aa4_norm.mp3",
+    "slow": "audio_hd/puzzle_2d8aa4_slow.mp3"
+  },
+  "cozy": {
+    "norm": "audio_hd/cozy_906268_norm.mp3",
+    "slow": "audio_hd/cozy_906268_slow.mp3"
+  },
+  "music": {
+    "norm": "audio_hd/music_18d676_norm.mp3",
+    "slow": "audio_hd/music_18d676_slow.mp3"
+  },
+  "jazz": {
+    "norm": "audio_hd/jazz_2b21d9_norm.mp3",
+    "slow": "audio_hd/jazz_2b21d9_slow.mp3"
+  },
+  "cheese": {
+    "norm": "audio_hd/cheese_fea0f1_norm.mp3",
+    "slow": "audio_hd/cheese_fea0f1_slow.mp3"
+  },
+  "jump": {
+    "norm": "audio_hd/jump_ba535e_norm.mp3",
+    "slow": "audio_hd/jump_ba535e_slow.mp3"
+  },
+  "June": {
+    "norm": "audio_hd/june_688937_norm.mp3",
+    "slow": "audio_hd/june_688937_slow.mp3"
+  },
+  "budge": {
+    "norm": "audio_hd/budge_eda70c_norm.mp3",
+    "slow": "audio_hd/budge_eda70c_slow.mp3"
+  },
+  "three": {
+    "norm": "audio_hd/three_35d6d3_norm.mp3",
+    "slow": "audio_hd/three_35d6d3_slow.mp3"
+  },
+  "free": {
+    "norm": "audio_hd/free_aa2d6e_norm.mp3",
+    "slow": "audio_hd/free_aa2d6e_slow.mp3"
+  },
+  "thin": {
+    "norm": "audio_hd/thin_36ea88_norm.mp3",
+    "slow": "audio_hd/thin_36ea88_slow.mp3"
+  },
+  "fin": {
+    "norm": "audio_hd/fin_d79695_norm.mp3",
+    "slow": "audio_hd/fin_d79695_slow.mp3"
+  },
+  "thought": {
+    "norm": "audio_hd/thought_4e8f41_norm.mp3",
+    "slow": "audio_hd/thought_4e8f41_slow.mp3"
+  },
+  "fought": {
+    "norm": "audio_hd/fought_69318f_norm.mp3",
+    "slow": "audio_hd/fought_69318f_slow.mp3"
+  },
+  "bath": {
+    "norm": "audio_hd/bath_d01bef_norm.mp3",
+    "slow": "audio_hd/bath_d01bef_slow.mp3"
+  },
+  "laugh": {
+    "norm": "audio_hd/laugh_c95d89_norm.mp3",
+    "slow": "audio_hd/laugh_c95d89_slow.mp3"
+  },
+  "mouth": {
+    "norm": "audio_hd/mouth_cb5786_norm.mp3",
+    "slow": "audio_hd/mouth_cb5786_slow.mp3"
+  },
+  "mouse": {
+    "norm": "audio_hd/mouse_40203a_norm.mp3",
+    "slow": "audio_hd/mouse_40203a_slow.mp3"
+  },
+  "lll": {
+    "norm": "audio_hd/lll_bf083d_norm.mp3",
+    "slow": "audio_hd/lll_bf083d_slow.mp3"
+  },
+  "la": {
+    "norm": "audio_hd/la_c9089f_norm.mp3",
+    "slow": "audio_hd/la_c9089f_slow.mp3"
+  },
+  "lee": {
+    "norm": "audio_hd/lee_b0f8b4_norm.mp3",
+    "slow": "audio_hd/lee_b0f8b4_slow.mp3"
+  },
+  "leaf": {
+    "norm": "audio_hd/leaf_bab4ff_norm.mp3",
+    "slow": "audio_hd/leaf_bab4ff_slow.mp3"
+  },
+  "lion": {
+    "norm": "audio_hd/lion_6b42d0_norm.mp3",
+    "slow": "audio_hd/lion_6b42d0_slow.mp3"
+  },
+  "lamp": {
+    "norm": "audio_hd/lamp_263add_norm.mp3",
+    "slow": "audio_hd/lamp_263add_slow.mp3"
+  },
+  "ball": {
+    "norm": "audio_hd/ball_7a10ea_norm.mp3",
+    "slow": "audio_hd/ball_7a10ea_slow.mp3"
+  },
+  "bell": {
+    "norm": "audio_hd/bell_8d45c8_norm.mp3",
+    "slow": "audio_hd/bell_8d45c8_slow.mp3"
+  },
+  "shhh": {
+    "norm": "audio_hd/shhh_5298f4_norm.mp3",
+    "slow": "audio_hd/shhh_5298f4_slow.mp3"
+  },
+  "she": {
+    "norm": "audio_hd/she_9eb0d0_norm.mp3",
+    "slow": "audio_hd/she_9eb0d0_slow.mp3"
+  },
+  "shield": {
+    "norm": "audio_hd/shield_28c69b_norm.mp3",
+    "slow": "audio_hd/shield_28c69b_slow.mp3"
+  },
+  "ssss": {
+    "norm": "audio_hd/ssss_8f60c8_norm.mp3",
+    "slow": "audio_hd/ssss_8f60c8_slow.mp3"
+  },
+  "saaa": {
+    "norm": "audio_hd/saaa_2039d0_norm.mp3",
+    "slow": "audio_hd/saaa_2039d0_slow.mp3"
+  },
+  "sat": {
+    "norm": "audio_hd/sat_53e825_norm.mp3",
+    "slow": "audio_hd/sat_53e825_slow.mp3"
+  },
+  "ffff": {
+    "norm": "audio_hd/ffff_ece926_norm.mp3",
+    "slow": "audio_hd/ffff_ece926_slow.mp3"
+  },
+  "fiii": {
+    "norm": "audio_hd/fiii_b34c5a_norm.mp3",
+    "slow": "audio_hd/fiii_b34c5a_slow.mp3"
+  },
+  "suuu": {
+    "norm": "audio_hd/suuu_6e28b6_norm.mp3",
+    "slow": "audio_hd/suuu_6e28b6_slow.mp3"
+  },
+  "sun": {
+    "norm": "audio_hd/sun_ebd556_norm.mp3",
+    "slow": "audio_hd/sun_ebd556_slow.mp3"
+  },
+  "llll": {
+    "norm": "audio_hd/llll_562b53_norm.mp3",
+    "slow": "audio_hd/llll_562b53_slow.mp3"
+  },
+  "laaa": {
+    "norm": "audio_hd/laaa_1e9043_norm.mp3",
+    "slow": "audio_hd/laaa_1e9043_slow.mp3"
+  },
+  "mmmm": {
+    "norm": "audio_hd/mmmm_9de37a_norm.mp3",
+    "slow": "audio_hd/mmmm_9de37a_slow.mp3"
+  },
+  "maaa": {
+    "norm": "audio_hd/maaa_e6787d_norm.mp3",
+    "slow": "audio_hd/maaa_e6787d_slow.mp3"
+  },
+  "mat": {
+    "norm": "audio_hd/mat_4a258d_norm.mp3",
+    "slow": "audio_hd/mat_4a258d_slow.mp3"
+  },
+  "That hero is more stronger!": {
+    "norm": "audio_hd/that_hero_is_more_stronger_d88cb7_norm.mp3",
+    "slow": "audio_hd/that_hero_is_more_stronger_d88cb7_slow.mp3"
+  },
+  "stronger": {
+    "norm": "audio_hd/stronger_f068fc_norm.mp3",
+    "slow": "audio_hd/stronger_f068fc_slow.mp3"
+  },
+  "What did it said?": {
+    "norm": "audio_hd/what_did_it_said_557b43_norm.mp3",
+    "slow": "audio_hd/what_did_it_said_557b43_slow.mp3"
+  },
+  "What did it say?": {
+    "norm": "audio_hd/what_did_it_say_83ca1d_norm.mp3",
+    "slow": "audio_hd/what_did_it_say_83ca1d_slow.mp3"
+  },
+  "He goed to the cave": {
+    "norm": "audio_hd/he_goed_to_the_cave_5a0ebe_norm.mp3",
+    "slow": "audio_hd/he_goed_to_the_cave_5a0ebe_slow.mp3"
+  },
+  "He went to the cave": {
+    "norm": "audio_hd/he_went_to_the_cave_a7c92a_norm.mp3",
+    "slow": "audio_hd/he_went_to_the_cave_a7c92a_slow.mp3"
+  },
+  "Does the shrimp keychain LOOK real, or IS it real?": {
+    "norm": "audio_hd/does_the_shrimp_keychain_look_real_6791c4_norm.mp3",
+    "slow": "audio_hd/does_the_shrimp_keychain_look_real_6791c4_slow.mp3"
+  },
+  "It only LOOKS real": {
+    "norm": "audio_hd/it_only_looks_real_c6f7b9_norm.mp3",
+    "slow": "audio_hd/it_only_looks_real_c6f7b9_slow.mp3"
+  },
+  "Does the toy shark LOOK scary, or IS it dangerous?": {
+    "norm": "audio_hd/does_the_toy_shark_look_scary_or_i_97e289_norm.mp3",
+    "slow": "audio_hd/does_the_toy_shark_look_scary_or_i_97e289_slow.mp3"
+  },
+  "It only LOOKS scary": {
+    "norm": "audio_hd/it_only_looks_scary_8d7b88_norm.mp3",
+    "slow": "audio_hd/it_only_looks_scary_8d7b88_slow.mp3"
+  },
+  "Does the cloud LOOK like a dragon, or IS it a real dragon?": {
+    "norm": "audio_hd/does_the_cloud_look_like_a_dragon__a3d0cd_norm.mp3",
+    "slow": "audio_hd/does_the_cloud_look_like_a_dragon__a3d0cd_slow.mp3"
+  },
+  "It only LOOKS like a dragon": {
+    "norm": "audio_hd/it_only_looks_like_a_dragon_328144_norm.mp3",
+    "slow": "audio_hd/it_only_looks_like_a_dragon_328144_slow.mp3"
+  },
+  "Did he SAY he was done, or IS he actually finished?": {
+    "norm": "audio_hd/did_he_say_he_was_done_or_is_he_ac_c8f913_norm.mp3",
+    "slow": "audio_hd/did_he_say_he_was_done_or_is_he_ac_c8f913_slow.mp3"
+  },
+  "Check if he IS finished": {
+    "norm": "audio_hd/check_if_he_is_finished_24e425_norm.mp3",
+    "slow": "audio_hd/check_if_he_is_finished_24e425_slow.mp3"
+  },
+  "Because...": {
+    "norm": "audio_hd/because_946625_norm.mp3",
+    "slow": "audio_hd/because_946625_slow.mp3"
+  },
+  "The word means...": {
+    "norm": "audio_hd/the_word_means_79bd28_norm.mp3",
+    "slow": "audio_hd/the_word_means_79bd28_slow.mp3"
+  },
+  "It sounds like...": {
+    "norm": "audio_hd/it_sounds_like_9cc2e3_norm.mp3",
+    "slow": "audio_hd/it_sounds_like_9cc2e3_slow.mp3"
+  },
+  "right": {
+    "norm": "audio_hd/right_7c4f29_norm.mp3",
+    "slow": "audio_hd/right_7c4f29_slow.mp3"
+  },
+  "light": {
+    "norm": "audio_hd/light_2ac43a_norm.mp3",
+    "slow": "audio_hd/light_2ac43a_slow.mp3"
+  },
+  "rock": {
+    "norm": "audio_hd/rock_9a1f30_norm.mp3",
+    "slow": "audio_hd/rock_9a1f30_slow.mp3"
+  },
+  "lock": {
+    "norm": "audio_hd/lock_dce7c4_norm.mp3",
+    "slow": "audio_hd/lock_dce7c4_slow.mp3"
+  },
+  "pray": {
+    "norm": "audio_hd/pray_9a58e2_norm.mp3",
+    "slow": "audio_hd/pray_9a58e2_slow.mp3"
+  },
+  "play": {
+    "norm": "audio_hd/play_a3b34c_norm.mp3",
+    "slow": "audio_hd/play_a3b34c_slow.mp3"
+  },
+  "grass": {
+    "norm": "audio_hd/grass_09d440_norm.mp3",
+    "slow": "audio_hd/grass_09d440_slow.mp3"
+  },
+  "glass": {
+    "norm": "audio_hd/glass_2570c9_norm.mp3",
+    "slow": "audio_hd/glass_2570c9_slow.mp3"
+  },
+  "road": {
+    "norm": "audio_hd/road_3c68cb_norm.mp3",
+    "slow": "audio_hd/road_3c68cb_slow.mp3"
+  },
+  "load": {
+    "norm": "audio_hd/load_ec4d1e_norm.mp3",
+    "slow": "audio_hd/load_ec4d1e_slow.mp3"
+  },
+  "pan": {
+    "norm": "audio_hd/pan_96ac03_norm.mp3",
+    "slow": "audio_hd/pan_96ac03_slow.mp3"
+  },
+  "fan": {
+    "norm": "audio_hd/fan_50bd8c_norm.mp3",
+    "slow": "audio_hd/fan_50bd8c_slow.mp3"
+  },
+  "pine": {
+    "norm": "audio_hd/pine_15dc8b_norm.mp3",
+    "slow": "audio_hd/pine_15dc8b_slow.mp3"
+  },
+  "fine": {
+    "norm": "audio_hd/fine_fff259_norm.mp3",
+    "slow": "audio_hd/fine_fff259_slow.mp3"
+  },
+  "berry": {
+    "norm": "audio_hd/berry_5076e3_norm.mp3",
+    "slow": "audio_hd/berry_5076e3_slow.mp3"
+  },
+  "very": {
+    "norm": "audio_hd/very_f01644_norm.mp3",
+    "slow": "audio_hd/very_f01644_slow.mp3"
+  },
+  "boat": {
+    "norm": "audio_hd/boat_dd8fc4_norm.mp3",
+    "slow": "audio_hd/boat_dd8fc4_slow.mp3"
+  },
+  "vote": {
+    "norm": "audio_hd/vote_4ca5d1_norm.mp3",
+    "slow": "audio_hd/vote_4ca5d1_slow.mp3"
+  },
+  "best": {
+    "norm": "audio_hd/best_db8220_norm.mp3",
+    "slow": "audio_hd/best_db8220_slow.mp3"
+  },
+  "vest": {
+    "norm": "audio_hd/vest_8140ab_norm.mp3",
+    "slow": "audio_hd/vest_8140ab_slow.mp3"
+  },
+  "sheep": {
+    "norm": "audio_hd/sheep_23ec24_norm.mp3",
+    "slow": "audio_hd/sheep_23ec24_slow.mp3"
+  },
+  "ship": {
+    "norm": "audio_hd/ship_2a3f11_norm.mp3",
+    "slow": "audio_hd/ship_2a3f11_slow.mp3"
+  },
+  "seat": {
+    "norm": "audio_hd/seat_554e4b_norm.mp3",
+    "slow": "audio_hd/seat_554e4b_slow.mp3"
+  },
+  "sit": {
+    "norm": "audio_hd/sit_87d4ee_norm.mp3",
+    "slow": "audio_hd/sit_87d4ee_slow.mp3"
+  },
+  "beat": {
+    "norm": "audio_hd/beat_ed6966_norm.mp3",
+    "slow": "audio_hd/beat_ed6966_slow.mp3"
+  },
+  "bit": {
+    "norm": "audio_hd/bit_f67169_norm.mp3",
+    "slow": "audio_hd/bit_f67169_slow.mp3"
+  },
+  "pen": {
+    "norm": "audio_hd/pen_03f00e_norm.mp3",
+    "slow": "audio_hd/pen_03f00e_slow.mp3"
+  },
+  "fast": {
+    "norm": "audio_hd/fast_31d454_norm.mp3",
+    "slow": "audio_hd/fast_31d454_slow.mp3"
+  },
+  "desk": {
+    "norm": "audio_hd/desk_b506e0_norm.mp3",
+    "slow": "audio_hd/desk_b506e0_slow.mp3"
+  },
+  "milk": {
+    "norm": "audio_hd/milk_ecbdb8_norm.mp3",
+    "slow": "audio_hd/milk_ecbdb8_slow.mp3"
+  },
+  "cold": {
+    "norm": "audio_hd/cold_75e52a_norm.mp3",
+    "slow": "audio_hd/cold_75e52a_slow.mp3"
+  },
+  "hand": {
+    "norm": "audio_hd/hand_573ce5_norm.mp3",
+    "slow": "audio_hd/hand_573ce5_slow.mp3"
+  },
+  "belt": {
+    "norm": "audio_hd/belt_960dc4_norm.mp3",
+    "slow": "audio_hd/belt_960dc4_slow.mp3"
+  },
+  "Open the light, please!": {
+    "norm": "audio_hd/open_the_light_please_ca9221_norm.mp3",
+    "slow": "audio_hd/open_the_light_please_ca9221_slow.mp3"
+  },
+  "Turn on the light": {
+    "norm": "audio_hd/turn_on_the_light_1b0403_norm.mp3",
+    "slow": "audio_hd/turn_on_the_light_1b0403_slow.mp3"
+  },
+  "Close the TV now": {
+    "norm": "audio_hd/close_the_tv_now_c9c766_norm.mp3",
+    "slow": "audio_hd/close_the_tv_now_c9c766_slow.mp3"
+  },
+  "Turn off the TV": {
+    "norm": "audio_hd/turn_off_the_tv_53f5bd_norm.mp3",
+    "slow": "audio_hd/turn_off_the_tv_53f5bd_slow.mp3"
+  },
+  "I need to eat my medicine": {
+    "norm": "audio_hd/i_need_to_eat_my_medicine_d4cbe2_norm.mp3",
+    "slow": "audio_hd/i_need_to_eat_my_medicine_d4cbe2_slow.mp3"
+  },
+  "Take my medicine": {
+    "norm": "audio_hd/take_my_medicine_01cd9a_norm.mp3",
+    "slow": "audio_hd/take_my_medicine_01cd9a_slow.mp3"
+  },
+  "He plays the game very well!": {
+    "norm": "audio_hd/he_plays_the_game_very_well_a0813a_norm.mp3",
+    "slow": "audio_hd/he_plays_the_game_very_well_a0813a_slow.mp3"
+  },
+  "He is good at the game": {
+    "norm": "audio_hd/he_is_good_at_the_game_40e2af_norm.mp3",
+    "slow": "audio_hd/he_is_good_at_the_game_40e2af_slow.mp3"
+  },
+  "I saw big dog at the park": {
+    "norm": "audio_hd/i_saw_big_dog_at_the_park_ff6a71_norm.mp3",
+    "slow": "audio_hd/i_saw_big_dog_at_the_park_ff6a71_slow.mp3"
+  },
+  "I saw a big dog": {
+    "norm": "audio_hd/i_saw_a_big_dog_aaba4d_norm.mp3",
+    "slow": "audio_hd/i_saw_a_big_dog_aaba4d_slow.mp3"
+  },
+  "I ate three cookie": {
+    "norm": "audio_hd/i_ate_three_cookie_722c01_norm.mp3",
+    "slow": "audio_hd/i_ate_three_cookie_722c01_slow.mp3"
+  },
+  "I ate three cookies": {
+    "norm": "audio_hd/i_ate_three_cookies_03252a_norm.mp3",
+    "slow": "audio_hd/i_ate_three_cookies_03252a_slow.mp3"
+  },
+  "I want a apple": {
+    "norm": "audio_hd/i_want_a_apple_2fa4a2_norm.mp3",
+    "slow": "audio_hd/i_want_a_apple_2fa4a2_slow.mp3"
+  },
+  "I want an apple": {
+    "norm": "audio_hd/i_want_an_apple_42ce3d_norm.mp3",
+    "slow": "audio_hd/i_want_an_apple_42ce3d_slow.mp3"
+  },
+  "He buyed a new game": {
+    "norm": "audio_hd/he_buyed_a_new_game_ad130e_norm.mp3",
+    "slow": "audio_hd/he_buyed_a_new_game_ad130e_slow.mp3"
+  },
+  "He bought a new game": {
+    "norm": "audio_hd/he_bought_a_new_game_6b8b14_norm.mp3",
+    "slow": "audio_hd/he_bought_a_new_game_6b8b14_slow.mp3"
+  },
+  "Did you went to school?": {
+    "norm": "audio_hd/did_you_went_to_school_e433e2_norm.mp3",
+    "slow": "audio_hd/did_you_went_to_school_e433e2_slow.mp3"
+  },
+  "Did you go to school?": {
+    "norm": "audio_hd/did_you_go_to_school_4d4fbc_norm.mp3",
+    "slow": "audio_hd/did_you_go_to_school_4d4fbc_slow.mp3"
+  },
+  "She falled down on the grass": {
+    "norm": "audio_hd/she_falled_down_on_the_grass_6ac77f_norm.mp3",
+    "slow": "audio_hd/she_falled_down_on_the_grass_6ac77f_slow.mp3"
+  },
+  "She fell down": {
+    "norm": "audio_hd/she_fell_down_a214e6_norm.mp3",
+    "slow": "audio_hd/she_fell_down_a214e6_slow.mp3"
+  },
+  "The cat is inside the box. Which sentence is right?": {
+    "norm": "audio_hd/the_cat_is_inside_the_box_which_se_454d11_norm.mp3",
+    "slow": "audio_hd/the_cat_is_inside_the_box_which_se_454d11_slow.mp3"
+  },
+  "The cat is in the box": {
+    "norm": "audio_hd/the_cat_is_in_the_box_b45a5a_norm.mp3",
+    "slow": "audio_hd/the_cat_is_in_the_box_b45a5a_slow.mp3"
+  },
+  "The book is sitting on top of the desk. Which sentence is right?": {
+    "norm": "audio_hd/the_book_is_sitting_on_top_of_the__f5d658_norm.mp3",
+    "slow": "audio_hd/the_book_is_sitting_on_top_of_the__f5d658_slow.mp3"
+  },
+  "The book is on the desk": {
+    "norm": "audio_hd/the_book_is_on_the_desk_e72d29_norm.mp3",
+    "slow": "audio_hd/the_book_is_on_the_desk_e72d29_slow.mp3"
+  },
+  "The little fox jumped over the big log.": {
+    "norm": "audio_hd/the_little_fox_jumped_over_the_big_4dfa28_norm.mp3",
+    "slow": "audio_hd/the_little_fox_jumped_over_the_big_4dfa28_slow.mp3"
+  },
+  "A calm bee flew past the bright flower.": {
+    "norm": "audio_hd/a_calm_bee_flew_past_the_bright_fl_ac0bd8_norm.mp3",
+    "slow": "audio_hd/a_calm_bee_flew_past_the_bright_fl_ac0bd8_slow.mp3"
+  },
+  "My friend and I walked home after school.": {
+    "norm": "audio_hd/my_friend_and_i_walked_home_after__919055_norm.mp3",
+    "slow": "audio_hd/my_friend_and_i_walked_home_after__919055_slow.mp3"
+  },
+  "The fast train zoomed through the dark tunnel.": {
+    "norm": "audio_hd/the_fast_train_zoomed_through_the__cc001a_norm.mp3",
+    "slow": "audio_hd/the_fast_train_zoomed_through_the__cc001a_slow.mp3"
+  },
+  "She put on her warm coat in the rain.": {
+    "norm": "audio_hd/she_put_on_her_warm_coat_in_the_ra_5c704a_norm.mp3",
+    "slow": "audio_hd/she_put_on_her_warm_coat_in_the_ra_5c704a_slow.mp3"
+  },
+  "dinosaur": {
+    "norm": "audio_hd/dinosaur_033187_norm.mp3",
+    "slow": "audio_hd/dinosaur_033187_slow.mp3"
+  },
+  "understand": {
+    "norm": "audio_hd/understand_67b0d7_norm.mp3",
+    "slow": "audio_hd/understand_67b0d7_slow.mp3"
+  },
+  "adventure": {
+    "norm": "audio_hd/adventure_7cb487_norm.mp3",
+    "slow": "audio_hd/adventure_7cb487_slow.mp3"
+  },
+  "important": {
+    "norm": "audio_hd/important_48818f_norm.mp3",
+    "slow": "audio_hd/important_48818f_slow.mp3"
+  },
+  "together": {
+    "norm": "audio_hd/together_db3f39_norm.mp3",
+    "slow": "audio_hd/together_db3f39_slow.mp3"
+  },
+  "wonderful": {
+    "norm": "audio_hd/wonderful_9f608a_norm.mp3",
+    "slow": "audio_hd/wonderful_9f608a_slow.mp3"
+  },
+  "caterpillar": {
+    "norm": "audio_hd/caterpillar_087255_norm.mp3",
+    "slow": "audio_hd/caterpillar_087255_slow.mp3"
+  },
+  "exciting": {
+    "norm": "audio_hd/exciting_e82fa6_norm.mp3",
+    "slow": "audio_hd/exciting_e82fa6_slow.mp3"
+  },
+  "Leo found a fuzzy spider on his desk. It looked very real and had eight long legs. When he tapped it, he laughed because it was a plastic toy.": {
+    "norm": "audio_hd/leo_found_a_fuzzy_spider_on_his_de_9d44bc_norm.mp3",
+    "slow": "audio_hd/leo_found_a_fuzzy_spider_on_his_de_9d44bc_slow.mp3"
+  },
+  "Mina checked her backpack for her house key, but it was not there. Next, she looked inside her coat pocket and found only a coin. Finally, she lifted the blue mat and spotted the shiny key.": {
+    "norm": "audio_hd/mina_checked_her_backpack_for_her__226bb4_norm.mp3",
+    "slow": "audio_hd/mina_checked_her_backpack_for_her__226bb4_slow.mp3"
+  },
+  "The class planned to play soccer on the field after lunch. Right before the bell rang, heavy rain started tapping on the windows. Everyone stayed inside and built a giant block castle instead.": {
+    "norm": "audio_hd/the_class_planned_to_play_soccer_o_d5557c_norm.mp3",
+    "slow": "audio_hd/the_class_planned_to_play_soccer_o_d5557c_slow.mp3"
+  },
+  "Sam stacked twenty wooden blocks into a tall tower. He was very careful and did not rush. Then his puppy wagged its tail, bumped the table, and the whole tower tumbled down.": {
+    "norm": "audio_hd/sam_stacked_twenty_wooden_blocks_i_9d04a5_norm.mp3",
+    "slow": "audio_hd/sam_stacked_twenty_wooden_blocks_i_9d04a5_slow.mp3"
+  },
+  "Because the story says...": {
+    "norm": "audio_hd/because_the_story_says_8c8224_norm.mp3",
+    "slow": "audio_hd/because_the_story_says_8c8224_slow.mp3"
+  },
+  "I noticed that...": {
+    "norm": "audio_hd/i_noticed_that_0cc3c3_norm.mp3",
+    "slow": "audio_hd/i_noticed_that_0cc3c3_slow.mp3"
+  },
+  "know": {
+    "norm": "audio_hd/know_af9dc3_norm.mp3",
+    "slow": "audio_hd/know_af9dc3_slow.mp3"
+  },
+  "knee": {
+    "norm": "audio_hd/knee_22b84b_norm.mp3",
+    "slow": "audio_hd/knee_22b84b_slow.mp3"
+  },
+  "write": {
+    "norm": "audio_hd/write_efb2a6_norm.mp3",
+    "slow": "audio_hd/write_efb2a6_slow.mp3"
+  },
+  "wrap": {
+    "norm": "audio_hd/wrap_ccfc59_norm.mp3",
+    "slow": "audio_hd/wrap_ccfc59_slow.mp3"
+  },
+  "night": {
+    "norm": "audio_hd/night_93a04b_norm.mp3",
+    "slow": "audio_hd/night_93a04b_slow.mp3"
+  },
+  "climb": {
+    "norm": "audio_hd/climb_28b3da_norm.mp3",
+    "slow": "audio_hd/climb_28b3da_slow.mp3"
+  },
+  "thumb": {
+    "norm": "audio_hd/thumb_f12105_norm.mp3",
+    "slow": "audio_hd/thumb_f12105_slow.mp3"
+  },
+  "It rained, blank, we stayed inside.": {
+    "norm": "audio_hd/it_rained_blank_we_stayed_inside_ae3b86_norm.mp3",
+    "slow": "audio_hd/it_rained_blank_we_stayed_inside_ae3b86_slow.mp3"
+  },
+  "It rained, so we stayed inside.": {
+    "norm": "audio_hd/it_rained_so_we_stayed_inside_c0c975_norm.mp3",
+    "slow": "audio_hd/it_rained_so_we_stayed_inside_c0c975_slow.mp3"
+  },
+  "We stayed inside, blank, it rained.": {
+    "norm": "audio_hd/we_stayed_inside_blank_it_rained_a25397_norm.mp3",
+    "slow": "audio_hd/we_stayed_inside_blank_it_rained_a25397_slow.mp3"
+  },
+  "We stayed inside because it rained.": {
+    "norm": "audio_hd/we_stayed_inside_because_it_rained_78b69f_norm.mp3",
+    "slow": "audio_hd/we_stayed_inside_because_it_rained_78b69f_slow.mp3"
+  },
+  "I like dogs, blank, my sister likes cats.": {
+    "norm": "audio_hd/i_like_dogs_blank_my_sister_likes__0c396a_norm.mp3",
+    "slow": "audio_hd/i_like_dogs_blank_my_sister_likes__0c396a_slow.mp3"
+  },
+  "I like dogs, but my sister likes cats.": {
+    "norm": "audio_hd/i_like_dogs_but_my_sister_likes_ca_f705f4_norm.mp3",
+    "slow": "audio_hd/i_like_dogs_but_my_sister_likes_ca_f705f4_slow.mp3"
+  },
+  "I put on my shoes, blank, walked outside.": {
+    "norm": "audio_hd/i_put_on_my_shoes_blank_walked_out_32d5da_norm.mp3",
+    "slow": "audio_hd/i_put_on_my_shoes_blank_walked_out_32d5da_slow.mp3"
+  },
+  "I put on my shoes and walked outside.": {
+    "norm": "audio_hd/i_put_on_my_shoes_and_walked_outsi_3c6757_norm.mp3",
+    "slow": "audio_hd/i_put_on_my_shoes_and_walked_outsi_3c6757_slow.mp3"
+  },
+  "The teacher talked a little too fast. What can you say?": {
+    "norm": "audio_hd/the_teacher_talked_a_little_too_fa_a374b2_norm.mp3",
+    "slow": "audio_hd/the_teacher_talked_a_little_too_fa_a374b2_slow.mp3"
+  },
+  "Can you say that slower, please?": {
+    "norm": "audio_hd/can_you_say_that_slower_please_8740c8_norm.mp3",
+    "slow": "audio_hd/can_you_say_that_slower_please_8740c8_slow.mp3"
+  },
+  "You see a brand-new word in your book. What can you ask?": {
+    "norm": "audio_hd/you_see_a_brand_new_word_in_your_b_b61c9a_norm.mp3",
+    "slow": "audio_hd/you_see_a_brand_new_word_in_your_b_b61c9a_slow.mp3"
+  },
+  "What does this word mean?": {
+    "norm": "audio_hd/what_does_this_word_mean_977fe1_norm.mp3",
+    "slow": "audio_hd/what_does_this_word_mean_977fe1_slow.mp3"
+  },
+  "You mixed up a word and want another turn. What can you say?": {
+    "norm": "audio_hd/you_mixed_up_a_word_and_want_anoth_5ec930_norm.mp3",
+    "slow": "audio_hd/you_mixed_up_a_word_and_want_anoth_5ec930_slow.mp3"
+  },
+  "Wait\u2014let me try again!": {
+    "norm": "audio_hd/wait_let_me_try_again_f0f50c_norm.mp3",
+    "slow": "audio_hd/wait_let_me_try_again_f0f50c_slow.mp3"
+  },
+  "A question feels tricky right now. What can you ask Teacher Ezra?": {
+    "norm": "audio_hd/a_question_feels_tricky_right_now__3a93cf_norm.mp3",
+    "slow": "audio_hd/a_question_feels_tricky_right_now__3a93cf_slow.mp3"
+  },
+  "Can I have a little hint?": {
+    "norm": "audio_hd/can_i_have_a_little_hint_f0e2f5_norm.mp3",
+    "slow": "audio_hd/can_i_have_a_little_hint_f0e2f5_slow.mp3"
+  },
+  "I can see a big blue whale! Which word means using your eyes?": {
+    "norm": "audio_hd/i_can_see_a_big_blue_whale_which_w_c14de3_norm.mp3",
+    "slow": "audio_hd/i_can_see_a_big_blue_whale_which_w_c14de3_slow.mp3"
+  },
+  "see": {
+    "norm": "audio_hd/see_1e8e42_norm.mp3",
+    "slow": "audio_hd/see_1e8e42_slow.mp3"
+  },
+  "The fish swims in the sea. Which word means the ocean?": {
+    "norm": "audio_hd/the_fish_swims_in_the_sea_which_wo_4af203_norm.mp3",
+    "slow": "audio_hd/the_fish_swims_in_the_sea_which_wo_4af203_slow.mp3"
+  },
+  "sea": {
+    "norm": "audio_hd/sea_804f74_norm.mp3",
+    "slow": "audio_hd/sea_804f74_slow.mp3"
+  },
+  "I have two red apples. Which word is the number 2?": {
+    "norm": "audio_hd/i_have_two_red_apples_which_word_i_f6fb6d_norm.mp3",
+    "slow": "audio_hd/i_have_two_red_apples_which_word_i_f6fb6d_slow.mp3"
+  },
+  "two": {
+    "norm": "audio_hd/two_b8a9f7_norm.mp3",
+    "slow": "audio_hd/two_b8a9f7_slow.mp3"
+  },
+  "Can I come too? Which word means also?": {
+    "norm": "audio_hd/can_i_come_too_which_word_means_al_c92ceb_norm.mp3",
+    "slow": "audio_hd/can_i_come_too_which_word_means_al_c92ceb_slow.mp3"
+  },
+  "too": {
+    "norm": "audio_hd/too_b403d3_norm.mp3",
+    "slow": "audio_hd/too_b403d3_slow.mp3"
+  },
+  "Listen! Can you hear the bird? Which word has ear inside it?": {
+    "norm": "audio_hd/listen_can_you_hear_the_bird_which_dad8d2_norm.mp3",
+    "slow": "audio_hd/listen_can_you_hear_the_bird_which_dad8d2_slow.mp3"
+  },
+  "hear": {
+    "norm": "audio_hd/hear_613d5e_norm.mp3",
+    "slow": "audio_hd/hear_613d5e_slow.mp3"
+  },
+  "Come sit right here! Which word means in this place?": {
+    "norm": "audio_hd/come_sit_right_here_which_word_mea_6c545a_norm.mp3",
+    "slow": "audio_hd/come_sit_right_here_which_word_mea_6c545a_slow.mp3"
+  },
+  "here": {
+    "norm": "audio_hd/here_6c9228_norm.mp3",
+    "slow": "audio_hd/here_6c9228_slow.mp3"
+  },
+  "an apple": {
+    "norm": "audio_hd/an_apple_735aa9_norm.mp3",
+    "slow": "audio_hd/an_apple_735aa9_slow.mp3"
+  },
+  "pick it up": {
+    "norm": "audio_hd/pick_it_up_ab978e_norm.mp3",
+    "slow": "audio_hd/pick_it_up_ab978e_slow.mp3"
+  },
+  "turn it off": {
+    "norm": "audio_hd/turn_it_off_5d77ce_norm.mp3",
+    "slow": "audio_hd/turn_it_off_5d77ce_slow.mp3"
+  },
+  "put it on": {
+    "norm": "audio_hd/put_it_on_d8a08e_norm.mp3",
+    "slow": "audio_hd/put_it_on_d8a08e_slow.mp3"
+  },
+  "look at it": {
+    "norm": "audio_hd/look_at_it_abd7e6_norm.mp3",
+    "slow": "audio_hd/look_at_it_abd7e6_slow.mp3"
+  },
+  "come in": {
+    "norm": "audio_hd/come_in_e19911_norm.mp3",
+    "slow": "audio_hd/come_in_e19911_slow.mp3"
+  },
+  "Are you ready?": {
+    "norm": "audio_hd/are_you_ready_4ea32b_norm.mp3",
+    "slow": "audio_hd/are_you_ready_4ea32b_slow.mp3"
+  },
+  "Do you like dogs?": {
+    "norm": "audio_hd/do_you_like_dogs_6367a4_norm.mp3",
+    "slow": "audio_hd/do_you_like_dogs_6367a4_slow.mp3"
+  },
+  "Where is my dog?": {
+    "norm": "audio_hd/where_is_my_dog_559f40_norm.mp3",
+    "slow": "audio_hd/where_is_my_dog_559f40_slow.mp3"
+  },
+  "What is that?": {
+    "norm": "audio_hd/what_is_that_f7a808_norm.mp3",
+    "slow": "audio_hd/what_is_that_f7a808_slow.mp3"
+  },
+  "I want the RED ball.": {
+    "norm": "audio_hd/i_want_the_red_ball_3db550_norm.mp3",
+    "slow": "audio_hd/i_want_the_red_ball_3db550_slow.mp3"
+  },
+  "HE has my hat!": {
+    "norm": "audio_hd/he_has_my_hat_242d3d_norm.mp3",
+    "slow": "audio_hd/he_has_my_hat_242d3d_slow.mp3"
+  },
+  "rain": {
+    "norm": "audio_hd/rain_23678d_norm.mp3",
+    "slow": "audio_hd/rain_23678d_slow.mp3"
+  },
+  "duck": {
+    "norm": "audio_hd/duck_368466_norm.mp3",
+    "slow": "audio_hd/duck_368466_slow.mp3"
+  },
+  "stop": {
+    "norm": "audio_hd/stop_ef399b_norm.mp3",
+    "slow": "audio_hd/stop_ef399b_slow.mp3"
+  },
+  "said": {
+    "norm": "audio_hd/said_b7b791_norm.mp3",
+    "slow": "audio_hd/said_b7b791_slow.mp3"
+  },
+  "was": {
+    "norm": "audio_hd/was_a77b35_norm.mp3",
+    "slow": "audio_hd/was_a77b35_slow.mp3"
+  },
+  "they": {
+    "norm": "audio_hd/they_2bb3d8_norm.mp3",
+    "slow": "audio_hd/they_2bb3d8_slow.mp3"
+  },
+  "what": {
+    "norm": "audio_hd/what_4a2028_norm.mp3",
+    "slow": "audio_hd/what_4a2028_slow.mp3"
+  },
+  "could": {
+    "norm": "audio_hd/could_f04413_norm.mp3",
+    "slow": "audio_hd/could_f04413_slow.mp3"
+  },
+  "friend": {
+    "norm": "audio_hd/friend_3af00c_norm.mp3",
+    "slow": "audio_hd/friend_3af00c_slow.mp3"
+  },
+  "come": {
+    "norm": "audio_hd/come_12de3a_norm.mp3",
+    "slow": "audio_hd/come_12de3a_slow.mp3"
+  },
+  "have": {
+    "norm": "audio_hd/have_b42dad_norm.mp3",
+    "slow": "audio_hd/have_b42dad_slow.mp3"
+  },
+  "blue": {
+    "norm": "audio_hd/blue_48d621_norm.mp3",
+    "slow": "audio_hd/blue_48d621_slow.mp3"
+  },
+  "green": {
+    "norm": "audio_hd/green_9f2741_norm.mp3",
+    "slow": "audio_hd/green_9f2741_slow.mp3"
+  },
+  "smile": {
+    "norm": "audio_hd/smile_3ddaeb_norm.mp3",
+    "slow": "audio_hd/smile_3ddaeb_slow.mp3"
+  },
+  "clap": {
+    "norm": "audio_hd/clap_bb5b2a_norm.mp3",
+    "slow": "audio_hd/clap_bb5b2a_slow.mp3"
+  },
+  "Yesterday, the frog did a jump. Which word means it happened yesterday?": {
+    "norm": "audio_hd/yesterday_the_frog_did_a_jump_whic_fed477_norm.mp3",
+    "slow": "audio_hd/yesterday_the_frog_did_a_jump_whic_fed477_slow.mp3"
+  },
+  "jumped": {
+    "norm": "audio_hd/jumped_a8eaa2_norm.mp3",
+    "slow": "audio_hd/jumped_a8eaa2_slow.mp3"
+  },
+  "You see two cats, not just one. Which word means more than one?": {
+    "norm": "audio_hd/you_see_two_cats_not_just_one_whic_25d4c6_norm.mp3",
+    "slow": "audio_hd/you_see_two_cats_not_just_one_whic_25d4c6_slow.mp3"
+  },
+  "cats": {
+    "norm": "audio_hd/cats_0832c1_norm.mp3",
+    "slow": "audio_hd/cats_0832c1_slow.mp3"
+  },
+  "Flip happy to mean not happy. Which word means not happy?": {
+    "norm": "audio_hd/flip_happy_to_mean_not_happy_which_0cce67_norm.mp3",
+    "slow": "audio_hd/flip_happy_to_mean_not_happy_which_0cce67_slow.mp3"
+  },
+  "unhappy": {
+    "norm": "audio_hd/unhappy_881bea_norm.mp3",
+    "slow": "audio_hd/unhappy_881bea_slow.mp3"
+  },
+  "The train is more fast than the bus. Which word is right?": {
+    "norm": "audio_hd/the_train_is_more_fast_than_the_bu_52c0f0_norm.mp3",
+    "slow": "audio_hd/the_train_is_more_fast_than_the_bu_52c0f0_slow.mp3"
+  },
+  "faster": {
+    "norm": "audio_hd/faster_dc3a38_norm.mp3",
+    "slow": "audio_hd/faster_dc3a38_slow.mp3"
+  },
+  "Right now, she is in the middle of a game. Which word means right now?": {
+    "norm": "audio_hd/right_now_she_is_in_the_middle_of__1eaf31_norm.mp3",
+    "slow": "audio_hd/right_now_she_is_in_the_middle_of__1eaf31_slow.mp3"
+  },
+  "playing": {
+    "norm": "audio_hd/playing_7ed501_norm.mp3",
+    "slow": "audio_hd/playing_7ed501_slow.mp3"
+  },
+  "A friend who is full of help is what?": {
+    "norm": "audio_hd/a_friend_who_is_full_of_help_is_wh_aa6413_norm.mp3",
+    "slow": "audio_hd/a_friend_who_is_full_of_help_is_wh_aa6413_slow.mp3"
+  },
+  "helpful": {
+    "norm": "audio_hd/helpful_c158b3_norm.mp3",
+    "slow": "audio_hd/helpful_c158b3_slow.mp3"
+  },
+  "cap": {
+    "norm": "audio_hd/cap_3d791e_norm.mp3",
+    "slow": "audio_hd/cap_3d791e_slow.mp3"
+  },
+  "cape": {
+    "norm": "audio_hd/cape_8b04f4_norm.mp3",
+    "slow": "audio_hd/cape_8b04f4_slow.mp3"
+  },
+  "kit": {
+    "norm": "audio_hd/kit_ffa044_norm.mp3",
+    "slow": "audio_hd/kit_ffa044_slow.mp3"
+  },
+  "kite": {
+    "norm": "audio_hd/kite_4781ac_norm.mp3",
+    "slow": "audio_hd/kite_4781ac_slow.mp3"
+  },
+  "hop": {
+    "norm": "audio_hd/hop_5f67b2_norm.mp3",
+    "slow": "audio_hd/hop_5f67b2_slow.mp3"
+  },
+  "hope": {
+    "norm": "audio_hd/hope_8c728e_norm.mp3",
+    "slow": "audio_hd/hope_8c728e_slow.mp3"
+  },
+  "cub": {
+    "norm": "audio_hd/cub_b8dbea_norm.mp3",
+    "slow": "audio_hd/cub_b8dbea_slow.mp3"
+  },
+  "cube": {
+    "norm": "audio_hd/cube_18a64f_norm.mp3",
+    "slow": "audio_hd/cube_18a64f_slow.mp3"
+  },
+  "tape": {
+    "norm": "audio_hd/tape_3ad766_norm.mp3",
+    "slow": "audio_hd/tape_3ad766_slow.mp3"
+  },
+  "cat": {
+    "norm": "audio_hd/cat_d077f2_norm.mp3",
+    "slow": "audio_hd/cat_d077f2_slow.mp3"
+  },
+  "hat": {
+    "norm": "audio_hd/hat_46b5e5_norm.mp3",
+    "slow": "audio_hd/hat_46b5e5_slow.mp3"
+  },
+  "hot": {
+    "norm": "audio_hd/hot_27369b_norm.mp3",
+    "slow": "audio_hd/hot_27369b_slow.mp3"
+  },
+  "shop": {
+    "norm": "audio_hd/shop_fb54f3_norm.mp3",
+    "slow": "audio_hd/shop_fb54f3_slow.mp3"
+  },
+  "rug": {
+    "norm": "audio_hd/rug_717de6_norm.mp3",
+    "slow": "audio_hd/rug_717de6_slow.mp3"
+  },
+  "run": {
+    "norm": "audio_hd/run_a53108_norm.mp3",
+    "slow": "audio_hd/run_a53108_slow.mp3"
+  },
+  "fit": {
+    "norm": "audio_hd/fit_1977c9_norm.mp3",
+    "slow": "audio_hd/fit_1977c9_slow.mp3"
+  },
+  "car": {
+    "norm": "audio_hd/car_e6d965_norm.mp3",
+    "slow": "audio_hd/car_e6d965_slow.mp3"
+  },
+  "star": {
+    "norm": "audio_hd/star_8ff953_norm.mp3",
+    "slow": "audio_hd/star_8ff953_slow.mp3"
+  },
+  "fork": {
+    "norm": "audio_hd/fork_b2fcb4_norm.mp3",
+    "slow": "audio_hd/fork_b2fcb4_slow.mp3"
+  },
+  "corn": {
+    "norm": "audio_hd/corn_c548ea_norm.mp3",
+    "slow": "audio_hd/corn_c548ea_slow.mp3"
+  },
+  "bird": {
+    "norm": "audio_hd/bird_abaecf_norm.mp3",
+    "slow": "audio_hd/bird_abaecf_slow.mp3"
+  },
+  "her": {
+    "norm": "audio_hd/her_a43b4c_norm.mp3",
+    "slow": "audio_hd/her_a43b4c_slow.mp3"
+  },
+  "surf": {
+    "norm": "audio_hd/surf_353c87_norm.mp3",
+    "slow": "audio_hd/surf_353c87_slow.mp3"
+  },
+  "turn": {
+    "norm": "audio_hd/turn_a850c1_norm.mp3",
+    "slow": "audio_hd/turn_a850c1_slow.mp3"
+  },
+  "Mina dropped her pencil. Blank picked it up.": {
+    "norm": "audio_hd/mina_dropped_her_pencil_blank_pick_e106da_norm.mp3",
+    "slow": "audio_hd/mina_dropped_her_pencil_blank_pick_e106da_slow.mp3"
+  },
+  "She picked it up.": {
+    "norm": "audio_hd/she_picked_it_up_7cdabb_norm.mp3",
+    "slow": "audio_hd/she_picked_it_up_7cdabb_slow.mp3"
+  },
+  "Leo kicked the soccer ball. Blank scored a goal!": {
+    "norm": "audio_hd/leo_kicked_the_soccer_ball_blank_s_c39935_norm.mp3",
+    "slow": "audio_hd/leo_kicked_the_soccer_ball_blank_s_c39935_slow.mp3"
+  },
+  "He scored a goal!": {
+    "norm": "audio_hd/he_scored_a_goal_e0ad99_norm.mp3",
+    "slow": "audio_hd/he_scored_a_goal_e0ad99_slow.mp3"
+  },
+  "Sam and Mina ran fast. Blank won the race!": {
+    "norm": "audio_hd/sam_and_mina_ran_fast_blank_won_th_2b1b19_norm.mp3",
+    "slow": "audio_hd/sam_and_mina_ran_fast_blank_won_th_2b1b19_slow.mp3"
+  },
+  "They won the race!": {
+    "norm": "audio_hd/they_won_the_race_fdf90f_norm.mp3",
+    "slow": "audio_hd/they_won_the_race_fdf90f_slow.mp3"
+  },
+  "The puppy wagged its tail. Blank was very happy!": {
+    "norm": "audio_hd/the_puppy_wagged_its_tail_blank_wa_d250c3_norm.mp3",
+    "slow": "audio_hd/the_puppy_wagged_its_tail_blank_wa_d250c3_slow.mp3"
+  },
+  "It was very happy!": {
+    "norm": "audio_hd/it_was_very_happy_fb517d_norm.mp3",
+    "slow": "audio_hd/it_was_very_happy_fb517d_slow.mp3"
+  },
+  "The dog ran.": {
+    "norm": "audio_hd/the_dog_ran_b05de2_norm.mp3",
+    "slow": "audio_hd/the_dog_ran_b05de2_slow.mp3"
+  },
+  "The dog ran?": {
+    "norm": "audio_hd/the_dog_ran_0c2377_norm.mp3",
+    "slow": "audio_hd/the_dog_ran_0c2377_slow.mp3"
+  },
+  "The dog ran!": {
+    "norm": "audio_hd/the_dog_ran_5b2588_norm.mp3",
+    "slow": "audio_hd/the_dog_ran_5b2588_slow.mp3"
+  },
+  "We got a puppy.": {
+    "norm": "audio_hd/we_got_a_puppy_17c180_norm.mp3",
+    "slow": "audio_hd/we_got_a_puppy_17c180_slow.mp3"
+  },
+  "We got a puppy?": {
+    "norm": "audio_hd/we_got_a_puppy_0998f8_norm.mp3",
+    "slow": "audio_hd/we_got_a_puppy_0998f8_slow.mp3"
+  },
+  "We got a puppy!": {
+    "norm": "audio_hd/we_got_a_puppy_a44628_norm.mp3",
+    "slow": "audio_hd/we_got_a_puppy_a44628_slow.mp3"
+  },
+  "It is snowing.": {
+    "norm": "audio_hd/it_is_snowing_e0ad79_norm.mp3",
+    "slow": "audio_hd/it_is_snowing_e0ad79_slow.mp3"
+  },
+  "It is snowing?": {
+    "norm": "audio_hd/it_is_snowing_763b3b_norm.mp3",
+    "slow": "audio_hd/it_is_snowing_763b3b_slow.mp3"
+  },
+  "It is snowing!": {
+    "norm": "audio_hd/it_is_snowing_dcd4ff_norm.mp3",
+    "slow": "audio_hd/it_is_snowing_dcd4ff_slow.mp3"
+  },
+  "You found the key.": {
+    "norm": "audio_hd/you_found_the_key_dec3ee_norm.mp3",
+    "slow": "audio_hd/you_found_the_key_dec3ee_slow.mp3"
+  },
+  "You found the key?": {
+    "norm": "audio_hd/you_found_the_key_31313d_norm.mp3",
+    "slow": "audio_hd/you_found_the_key_31313d_slow.mp3"
+  },
+  "You found the key!": {
+    "norm": "audio_hd/you_found_the_key_495780_norm.mp3",
+    "slow": "audio_hd/you_found_the_key_495780_slow.mp3"
+  },
+  "Sam put on his raincoat and grabbed an umbrella. What is the weather like?": {
+    "norm": "audio_hd/sam_put_on_his_raincoat_and_grabbe_325699_norm.mp3",
+    "slow": "audio_hd/sam_put_on_his_raincoat_and_grabbe_325699_slow.mp3"
+  },
+  "It is raining outside": {
+    "norm": "audio_hd/it_is_raining_outside_4629d5_norm.mp3",
+    "slow": "audio_hd/it_is_raining_outside_4629d5_slow.mp3"
+  },
+  "Mina blew out seven candles on a cake while everyone clapped. What day is it?": {
+    "norm": "audio_hd/mina_blew_out_seven_candles_on_a_c_bc9749_norm.mp3",
+    "slow": "audio_hd/mina_blew_out_seven_candles_on_a_c_bc9749_slow.mp3"
+  },
+  "It is her birthday": {
+    "norm": "audio_hd/it_is_her_birthday_f199df_norm.mp3",
+    "slow": "audio_hd/it_is_her_birthday_f199df_slow.mp3"
+  },
+  "Leo shivered, put on mittens, and saw white flakes falling. What is the weather?": {
+    "norm": "audio_hd/leo_shivered_put_on_mittens_and_sa_642a6c_norm.mp3",
+    "slow": "audio_hd/leo_shivered_put_on_mittens_and_sa_642a6c_slow.mp3"
+  },
+  "It is cold and snowy": {
+    "norm": "audio_hd/it_is_cold_and_snowy_194a4e_norm.mp3",
+    "slow": "audio_hd/it_is_cold_and_snowy_194a4e_slow.mp3"
+  },
+  "The puppy ran to its empty bowl and barked softly. What does it want?": {
+    "norm": "audio_hd/the_puppy_ran_to_its_empty_bowl_an_22218c_norm.mp3",
+    "slow": "audio_hd/the_puppy_ran_to_its_empty_bowl_an_22218c_slow.mp3"
+  },
+  "The puppy is hungry": {
+    "norm": "audio_hd/the_puppy_is_hungry_24982a_norm.mp3",
+    "slow": "audio_hd/the_puppy_is_hungry_24982a_slow.mp3"
+  },
+  "Your friend dropped their puzzle and looks upset. What could you say?": {
+    "norm": "audio_hd/your_friend_dropped_their_puzzle_a_22d495_norm.mp3",
+    "slow": "audio_hd/your_friend_dropped_their_puzzle_a_22d495_slow.mp3"
+  },
+  "I can help you pick it up!": {
+    "norm": "audio_hd/i_can_help_you_pick_it_up_e86cdd_norm.mp3",
+    "slow": "audio_hd/i_can_help_you_pick_it_up_e86cdd_slow.mp3"
+  },
+  "A new classmate is sitting alone at lunch. What could you say?": {
+    "norm": "audio_hd/a_new_classmate_is_sitting_alone_a_79891e_norm.mp3",
+    "slow": "audio_hd/a_new_classmate_is_sitting_alone_a_79891e_slow.mp3"
+  },
+  "Do you want to sit with me?": {
+    "norm": "audio_hd/do_you_want_to_sit_with_me_a2298a_norm.mp3",
+    "slow": "audio_hd/do_you_want_to_sit_with_me_a2298a_slow.mp3"
+  },
+  "You accidentally bumped your friend's block tower. What could you say?": {
+    "norm": "audio_hd/you_accidentally_bumped_your_frien_fd9225_norm.mp3",
+    "slow": "audio_hd/you_accidentally_bumped_your_frien_fd9225_slow.mp3"
+  },
+  "I'm sorry! Let's rebuild it together.": {
+    "norm": "audio_hd/i_m_sorry_let_s_rebuild_it_togethe_0c206a_norm.mp3",
+    "slow": "audio_hd/i_m_sorry_let_s_rebuild_it_togethe_0c206a_slow.mp3"
+  },
+  "Your friend drew a cool dragon picture and shows you. What could you say?": {
+    "norm": "audio_hd/your_friend_drew_a_cool_dragon_pic_e23894_norm.mp3",
+    "slow": "audio_hd/your_friend_drew_a_cool_dragon_pic_e23894_slow.mp3"
+  },
+  "I really like your dragon!": {
+    "norm": "audio_hd/i_really_like_your_dragon_6a99cd_norm.mp3",
+    "slow": "audio_hd/i_really_like_your_dragon_6a99cd_slow.mp3"
+  },
+  "An animal (amphibian)": {
+    "norm": "audio_hd/an_animal_amphibian_c79990_norm.mp3",
+    "slow": "audio_hd/an_animal_amphibian_c79990_slow.mp3"
+  },
+  "Green, smooth skin, long back legs": {
+    "norm": "audio_hd/green_smooth_skin_long_back_legs_4bbca1_norm.mp3",
+    "slow": "audio_hd/green_smooth_skin_long_back_legs_4bbca1_slow.mp3"
+  },
+  "Hops, swims, and catches bugs": {
+    "norm": "audio_hd/hops_swims_and_catches_bugs_18cf0b_norm.mp3",
+    "slow": "audio_hd/hops_swims_and_catches_bugs_18cf0b_slow.mp3"
+  },
+  "Near a pond or lily pad": {
+    "norm": "audio_hd/near_a_pond_or_lily_pad_127639_norm.mp3",
+    "slow": "audio_hd/near_a_pond_or_lily_pad_127639_slow.mp3"
+  },
+  "A vehicle (transportation)": {
+    "norm": "audio_hd/a_vehicle_transportation_0860de_norm.mp3",
+    "slow": "audio_hd/a_vehicle_transportation_0860de_slow.mp3"
+  },
+  "Long linked cars on metal tracks": {
+    "norm": "audio_hd/long_linked_cars_on_metal_tracks_c63d59_norm.mp3",
+    "slow": "audio_hd/long_linked_cars_on_metal_tracks_c63d59_slow.mp3"
+  },
+  "Carries people and zooms fast": {
+    "norm": "audio_hd/carries_people_and_zooms_fast_971b76_norm.mp3",
+    "slow": "audio_hd/carries_people_and_zooms_fast_971b76_slow.mp3"
+  },
+  "At a train station or tunnel": {
+    "norm": "audio_hd/at_a_train_station_or_tunnel_f87bb8_norm.mp3",
+    "slow": "audio_hd/at_a_train_station_or_tunnel_f87bb8_slow.mp3"
+  },
+  "Weather": {
+    "norm": "audio_hd/weather_1441df_norm.mp3",
+    "slow": "audio_hd/weather_1441df_slow.mp3"
+  },
+  "Wet drops falling from gray clouds": {
+    "norm": "audio_hd/wet_drops_falling_from_gray_clouds_05faa5_norm.mp3",
+    "slow": "audio_hd/wet_drops_falling_from_gray_clouds_05faa5_slow.mp3"
+  },
+  "Waters plants and makes puddles": {
+    "norm": "audio_hd/waters_plants_and_makes_puddles_624c9c_norm.mp3",
+    "slow": "audio_hd/waters_plants_and_makes_puddles_624c9c_slow.mp3"
+  },
+  "Outside in the sky": {
+    "norm": "audio_hd/outside_in_the_sky_eb67c6_norm.mp3",
+    "slow": "audio_hd/outside_in_the_sky_eb67c6_slow.mp3"
+  },
+  "A school bag": {
+    "norm": "audio_hd/a_school_bag_555328_norm.mp3",
+    "slow": "audio_hd/a_school_bag_555328_slow.mp3"
+  },
+  "Two straps, pockets, and a zipper": {
+    "norm": "audio_hd/two_straps_pockets_and_a_zipper_6b7837_norm.mp3",
+    "slow": "audio_hd/two_straps_pockets_and_a_zipper_6b7837_slow.mp3"
+  },
+  "Holds books, pencils, and lunch": {
+    "norm": "audio_hd/holds_books_pencils_and_lunch_e05841_norm.mp3",
+    "slow": "audio_hd/holds_books_pencils_and_lunch_e05841_slow.mp3"
+  },
+  "On your back at school": {
+    "norm": "audio_hd/on_your_back_at_school_90dbd1_norm.mp3",
+    "slow": "audio_hd/on_your_back_at_school_90dbd1_slow.mp3"
+  },
+  "First tap the fish, then tap the star.": {
+    "norm": "audio_hd/first_tap_the_fish_then_tap_the_st_8cf13a_norm.mp3",
+    "slow": "audio_hd/first_tap_the_fish_then_tap_the_st_8cf13a_slow.mp3"
+  },
+  "First tap the sun, then tap the dog.": {
+    "norm": "audio_hd/first_tap_the_sun_then_tap_the_dog_f5d835_norm.mp3",
+    "slow": "audio_hd/first_tap_the_sun_then_tap_the_dog_f5d835_slow.mp3"
+  },
+  "Before you tap the star, tap the dog.": {
+    "norm": "audio_hd/before_you_tap_the_star_tap_the_do_17dcf8_norm.mp3",
+    "slow": "audio_hd/before_you_tap_the_star_tap_the_do_17dcf8_slow.mp3"
+  },
+  "Tap the fish, and after that tap the sun.": {
+    "norm": "audio_hd/tap_the_fish_and_after_that_tap_th_7e974d_norm.mp3",
+    "slow": "audio_hd/tap_the_fish_and_after_that_tap_th_7e974d_slow.mp3"
+  },
+  "Before you tap the fish, tap the star.": {
+    "norm": "audio_hd/before_you_tap_the_fish_tap_the_st_f43209_norm.mp3",
+    "slow": "audio_hd/before_you_tap_the_fish_tap_the_st_f43209_slow.mp3"
+  },
+  "lake": {
+    "norm": "audio_hd/lake_97d986_norm.mp3",
+    "slow": "audio_hd/lake_97d986_slow.mp3"
+  },
+  "lemon": {
+    "norm": "audio_hd/lemon_3f24e5_norm.mp3",
+    "slow": "audio_hd/lemon_3f24e5_slow.mp3"
+  },
+  "ladder": {
+    "norm": "audio_hd/ladder_4fbf0d_norm.mp3",
+    "slow": "audio_hd/ladder_4fbf0d_slow.mp3"
+  },
+  "ladybug": {
+    "norm": "audio_hd/ladybug_7eef72_norm.mp3",
+    "slow": "audio_hd/ladybug_7eef72_slow.mp3"
+  },
+  "log": {
+    "norm": "audio_hd/log_dc1d71_norm.mp3",
+    "slow": "audio_hd/log_dc1d71_slow.mp3"
+  },
+  "top": {
+    "norm": "audio_hd/top_b28354_norm.mp3",
+    "slow": "audio_hd/top_b28354_slow.mp3"
+  },
+  "tent": {
+    "norm": "audio_hd/tent_7b65dc_norm.mp3",
+    "slow": "audio_hd/tent_7b65dc_slow.mp3"
+  },
+  "turtle": {
+    "norm": "audio_hd/turtle_d4705b_norm.mp3",
+    "slow": "audio_hd/turtle_d4705b_slow.mp3"
+  },
+  "tap": {
+    "norm": "audio_hd/tap_8f9864_norm.mp3",
+    "slow": "audio_hd/tap_8f9864_slow.mp3"
+  },
+  "tiger": {
+    "norm": "audio_hd/tiger_43b909_norm.mp3",
+    "slow": "audio_hd/tiger_43b909_slow.mp3"
+  },
+  "table": {
+    "norm": "audio_hd/table_aab9e1_norm.mp3",
+    "slow": "audio_hd/table_aab9e1_slow.mp3"
+  },
+  "toast": {
+    "norm": "audio_hd/toast_4f2900_norm.mp3",
+    "slow": "audio_hd/toast_4f2900_slow.mp3"
+  },
+  "feather": {
+    "norm": "audio_hd/feather_82d65a_norm.mp3",
+    "slow": "audio_hd/feather_82d65a_slow.mp3"
+  },
+  "fox": {
+    "norm": "audio_hd/fox_2b95d1_norm.mp3",
+    "slow": "audio_hd/fox_2b95d1_slow.mp3"
+  },
+  "flower": {
+    "norm": "audio_hd/flower_608f0b_norm.mp3",
+    "slow": "audio_hd/flower_608f0b_slow.mp3"
+  },
+  "firefly": {
+    "norm": "audio_hd/firefly_53f018_norm.mp3",
+    "slow": "audio_hd/firefly_53f018_slow.mp3"
+  },
+  "At noon, Mina ate pizza at the park. Who ate the pizza?": {
+    "norm": "audio_hd/at_noon_mina_ate_pizza_at_the_park_8c4536_norm.mp3",
+    "slow": "audio_hd/at_noon_mina_ate_pizza_at_the_park_8c4536_slow.mp3"
+  },
+  "Mina": {
+    "norm": "audio_hd/mina_6abdaf_norm.mp3",
+    "slow": "audio_hd/mina_6abdaf_slow.mp3"
+  },
+  "At noon, Mina ate pizza at the park. Where did she eat?": {
+    "norm": "audio_hd/at_noon_mina_ate_pizza_at_the_park_27ad50_norm.mp3",
+    "slow": "audio_hd/at_noon_mina_ate_pizza_at_the_park_27ad50_slow.mp3"
+  },
+  "At the park": {
+    "norm": "audio_hd/at_the_park_4b6df7_norm.mp3",
+    "slow": "audio_hd/at_the_park_4b6df7_slow.mp3"
+  },
+  "After school, Leo rode his bike home. When did he ride?": {
+    "norm": "audio_hd/after_school_leo_rode_his_bike_hom_b65fcf_norm.mp3",
+    "slow": "audio_hd/after_school_leo_rode_his_bike_hom_b65fcf_slow.mp3"
+  },
+  "After school": {
+    "norm": "audio_hd/after_school_675d80_norm.mp3",
+    "slow": "audio_hd/after_school_675d80_slow.mp3"
+  },
+  "Sam wore boots because it was muddy. Why did he wear boots?": {
+    "norm": "audio_hd/sam_wore_boots_because_it_was_mudd_beb4d8_norm.mp3",
+    "slow": "audio_hd/sam_wore_boots_because_it_was_mudd_beb4d8_slow.mp3"
+  },
+  "Because it was muddy": {
+    "norm": "audio_hd/because_it_was_muddy_e459dc_norm.mp3",
+    "slow": "audio_hd/because_it_was_muddy_e459dc_slow.mp3"
+  },
+  "That whale is very, very big! Pick one strong word.": {
+    "norm": "audio_hd/that_whale_is_very_very_big_pick_o_6db877_norm.mp3",
+    "slow": "audio_hd/that_whale_is_very_very_big_pick_o_6db877_slow.mp3"
+  },
+  "huge": {
+    "norm": "audio_hd/huge_b7cf27_norm.mp3",
+    "slow": "audio_hd/huge_b7cf27_slow.mp3"
+  },
+  "The little ant is very, very small! Pick one strong word.": {
+    "norm": "audio_hd/the_little_ant_is_very_very_small__d848b2_norm.mp3",
+    "slow": "audio_hd/the_little_ant_is_very_very_small__d848b2_slow.mp3"
+  },
+  "tiny": {
+    "norm": "audio_hd/tiny_d60cad_norm.mp3",
+    "slow": "audio_hd/tiny_d60cad_slow.mp3"
+  },
+  "Talk super quietly in the library! Pick one exact word.": {
+    "norm": "audio_hd/talk_super_quietly_in_the_library__b7d451_norm.mp3",
+    "slow": "audio_hd/talk_super_quietly_in_the_library__b7d451_slow.mp3"
+  },
+  "whisper": {
+    "norm": "audio_hd/whisper_24412a_norm.mp3",
+    "slow": "audio_hd/whisper_24412a_slow.mp3"
+  },
+  "The snow is very, very cold! Pick one strong word.": {
+    "norm": "audio_hd/the_snow_is_very_very_cold_pick_on_df9f33_norm.mp3",
+    "slow": "audio_hd/the_snow_is_very_very_cold_pick_on_df9f33_slow.mp3"
+  },
+  "freezing": {
+    "norm": "audio_hd/freezing_1648e1_norm.mp3",
+    "slow": "audio_hd/freezing_1648e1_slow.mp3"
+  },
+  "Look over there! What animal do you see?": {
+    "norm": "audio_hd/look_over_there_what_animal_do_you_f09980_norm.mp3",
+    "slow": "audio_hd/look_over_there_what_animal_do_you_f09980_slow.mp3"
+  },
+  "I see a tiny green frog in the glass tank!": {
+    "norm": "audio_hd/i_see_a_tiny_green_frog_in_the_gla_8590ef_norm.mp3",
+    "slow": "audio_hd/i_see_a_tiny_green_frog_in_the_gla_8590ef_slow.mp3"
+  },
+  "Is it jumping right now?": {
+    "norm": "audio_hd/is_it_jumping_right_now_1da0fb_norm.mp3",
+    "slow": "audio_hd/is_it_jumping_right_now_1da0fb_slow.mp3"
+  },
+  "Yes! It just hopped onto the big rock!": {
+    "norm": "audio_hd/yes_it_just_hopped_onto_the_big_ro_4be212_norm.mp3",
+    "slow": "audio_hd/yes_it_just_hopped_onto_the_big_ro_4be212_slow.mp3"
+  },
+  "Are you ready to write your story?": {
+    "norm": "audio_hd/are_you_ready_to_write_your_story_6de058_norm.mp3",
+    "slow": "audio_hd/are_you_ready_to_write_your_story_6de058_slow.mp3"
+  },
+  "Wait\u2014I cannot find my yellow pencil.": {
+    "norm": "audio_hd/wait_i_cannot_find_my_yellow_penci_642451_norm.mp3",
+    "slow": "audio_hd/wait_i_cannot_find_my_yellow_penci_642451_slow.mp3"
+  },
+  "Did you look inside your backpack?": {
+    "norm": "audio_hd/did_you_look_inside_your_backpack_0e5d51_norm.mp3",
+    "slow": "audio_hd/did_you_look_inside_your_backpack_0e5d51_slow.mp3"
+  },
+  "Oh! Here it is, right under my book!": {
+    "norm": "audio_hd/oh_here_it_is_right_under_my_book_f54a3f_norm.mp3",
+    "slow": "audio_hd/oh_here_it_is_right_under_my_book_f54a3f_slow.mp3"
+  },
+  "Oh no, it started raining outside.": {
+    "norm": "audio_hd/oh_no_it_started_raining_outside_089853_norm.mp3",
+    "slow": "audio_hd/oh_no_it_started_raining_outside_089853_slow.mp3"
+  },
+  "That is okay! We can play inside instead.": {
+    "norm": "audio_hd/that_is_okay_we_can_play_inside_in_db1fa4_norm.mp3",
+    "slow": "audio_hd/that_is_okay_we_can_play_inside_in_db1fa4_slow.mp3"
+  },
+  "What game do you want to play first?": {
+    "norm": "audio_hd/what_game_do_you_want_to_play_firs_b13228_norm.mp3",
+    "slow": "audio_hd/what_game_do_you_want_to_play_firs_b13228_slow.mp3"
+  },
+  "Let us build a huge castle with blocks!": {
+    "norm": "audio_hd/let_us_build_a_huge_castle_with_bl_33dd81_norm.mp3",
+    "slow": "audio_hd/let_us_build_a_huge_castle_with_bl_33dd81_slow.mp3"
+  },
+  "How does this puzzle feel right now?": {
+    "norm": "audio_hd/how_does_this_puzzle_feel_right_no_9cc3c4_norm.mp3",
+    "slow": "audio_hd/how_does_this_puzzle_feel_right_no_9cc3c4_slow.mp3"
+  },
+  "It feels a little tricky. Can I have a hint?": {
+    "norm": "audio_hd/it_feels_a_little_tricky_can_i_hav_83bef6_norm.mp3",
+    "slow": "audio_hd/it_feels_a_little_tricky_can_i_hav_83bef6_slow.mp3"
+  },
+  "Of course! Try matching the blue corner piece.": {
+    "norm": "audio_hd/of_course_try_matching_the_blue_co_14c4d9_norm.mp3",
+    "slow": "audio_hd/of_course_try_matching_the_blue_co_14c4d9_slow.mp3"
+  },
+  "Aha! That fits! Thank you, Teacher Ezra!": {
+    "norm": "audio_hd/aha_that_fits_thank_you_teacher_ez_8ebc7d_norm.mp3",
+    "slow": "audio_hd/aha_that_fits_thank_you_teacher_ez_8ebc7d_slow.mp3"
+  },
+  "cake": {
+    "norm": "audio_hd/cake_a1b858_norm.mp3",
+    "slow": "audio_hd/cake_a1b858_slow.mp3"
+  },
+  "mop": {
+    "norm": "audio_hd/mop_b72087_norm.mp3",
+    "slow": "audio_hd/mop_b72087_slow.mp3"
+  },
+  "king": {
+    "norm": "audio_hd/king_b20861_norm.mp3",
+    "slow": "audio_hd/king_b20861_slow.mp3"
+  },
+  "ring": {
+    "norm": "audio_hd/ring_1a5df9_norm.mp3",
+    "slow": "audio_hd/ring_1a5df9_slow.mp3"
+  },
+  "The small frog jumped.": {
+    "norm": "audio_hd/the_small_frog_jumped_4d8a76_norm.mp3",
+    "slow": "audio_hd/the_small_frog_jumped_4d8a76_slow.mp3"
+  },
+  "My dog likes red balls.": {
+    "norm": "audio_hd/my_dog_likes_red_balls_34afd2_norm.mp3",
+    "slow": "audio_hd/my_dog_likes_red_balls_34afd2_slow.mp3"
+  },
+  "Mina ate a sweet apple.": {
+    "norm": "audio_hd/mina_ate_a_sweet_apple_f3cee8_norm.mp3",
+    "slow": "audio_hd/mina_ate_a_sweet_apple_f3cee8_slow.mp3"
+  },
+  "The fast train went home.": {
+    "norm": "audio_hd/the_fast_train_went_home_cf3c2b_norm.mp3",
+    "slow": "audio_hd/the_fast_train_went_home_cf3c2b_slow.mp3"
+  },
+  "We play at the park.": {
+    "norm": "audio_hd/we_play_at_the_park_3dd557_norm.mp3",
+    "slow": "audio_hd/we_play_at_the_park_3dd557_slow.mp3"
+  }
+}
